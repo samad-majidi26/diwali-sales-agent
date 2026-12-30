@@ -16,3 +16,9 @@ conda activate ledger
 uvicorn agent_graph:api --port 9000
 
 http://127.0.0.1:9000
+#
+
+
+![alt text](<Screenshot 2026-12-30 at 16.44.53-2.png>)
+
+![alt text](<Screenshot 2026-12-30 at 16.45.00.png>)
