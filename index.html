@@ -1,0 +1,65 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diwali sales analyst</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f6f4;--card:#fff;--ink:#14241d;--line:#c9d6ce;--accent:#9c3f12}
+@media(prefers-color-scheme:dark){:root{--bg:#101714;--card:#18221d;--ink:#e3ece7;--line:#304038;--accent:#f09a5c}}
+body{margin:0 auto;max-width:860px;padding:16px;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,sans-serif}
+h1{font:600 26px Georgia,serif;margin:0 0 8px}
+.msg,#dash{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;margin:10px 0;overflow-x:auto}
+.user{margin-left:20%;border-color:var(--accent)}
+.text{white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:4px 8px;text-align:right;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+.sub td,.total td,.group td{font-weight:700}.total td{border-bottom:3px double}
+pre{white-space:pre-wrap;font-size:12px}
+form{position:sticky;bottom:0;display:flex;gap:8px;background:var(--bg);padding:10px 0}
+input{flex:1}input,button{font:inherit;padding:10px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:inherit}
+button{cursor:pointer}a{color:var(--accent)}
+.bar{height:12px;background:var(--accent)}
+</style>
+<h1>Diwali sales analyst</h1>
+<div id="dash" hidden></div>
+<p><button data-q="Create the full analysis report">Full analysis</button>
+<button data-q="Show total sales by gender">Sales by gender</button>
+<button data-q="Show the top 10 states by sales">Top states</button>
+<button data-q="Show sales by product category">Categories</button>
+<a href="/download">Download report</a></p>
+<div id="chat"></div>
+<form id="f"><input id="q" placeholder="Ask about the Diwali sales" autofocus><button id="b">Ask</button></form>
+<script>
+const thread=crypto.randomUUID();
+const el=(tag,text,parent)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;parent.appendChild(e);return e};
+const fmt=(v,name)=>typeof v!="number"?v??"":/year|id$/i.test(name)?v:/margin/i.test(name)?(v*100).toFixed(1)+"%":v.toLocaleString("en-US",{maximumFractionDigits:2});
+function grid(parent,cols,rows){const t=el("table",null,parent),h=el("tr",null,t);cols.forEach(c=>el("th",c,h));
+  rows.forEach(r=>{const tr=el("tr",null,t);r.forEach((v,i)=>el("td",fmt(v,cols[i]),tr))})}
+function send(text){
+  if(!text||b.disabled)return;
+  q.value="";el("div",text,chat).className="msg user";
+  const box=el("div",null,chat);box.className="msg";
+  listen(box,{q:text});
+}
+function listen(box,params){
+  b.disabled=true;
+  const out=el("div",null,box);out.className="text";
+  const es=new EventSource("/stream?"+new URLSearchParams({thread,...params}));
+  let waiting=false;
+  const on=(k,fn)=>es.addEventListener(k,e=>{fn(JSON.parse(e.data));box.scrollIntoView(false)});
+  on("token",t=>out.textContent+=t);
+  on("tool",t=>el("pre",t,box));
+  on("table",csv=>{const r=csv.trim().split("\n").map(l=>l.split(","));const head=r.shift();
+    const max=Math.max(...r.map(x=>+x.at(-1)));const t=el("table",null,box),h=el("tr",null,t);head.forEach(c=>el("th",c,h));
+    if(r.length>1&&max>0)el("th","",h);
+    r.forEach(x=>{const tr=el("tr",null,t);x.forEach(v=>el("td",v,tr));
+      if(r.length>1&&max>0){const c=el("td",null,tr);c.style.width="45%";el("div",null,c).style.width=Math.max(0,x.at(-1)/max*100)+"%";c.firstChild.className="bar"}})});
+  on("report",h=>el("div",null,box).innerHTML=h);
+  on("approval",a=>{waiting=true;const d=el("div","Allow "+a.tool+"? "+(a.args.query||""),box);
+    for(const [label,v] of [["Approve","yes"],["Reject","no"]])
+      el("button",label,d).onclick=()=>{d.remove();listen(box,{resume:v})}});
+  on("done",()=>{es.close();b.disabled=waiting});
+  es.onerror=()=>{es.close();b.disabled=false;out.textContent+=" Connection lost."};
+}
+f.onsubmit=e=>{e.preventDefault();send(q.value.trim())};
+document.querySelectorAll("[data-q]").forEach(x=>x.onclick=()=>send(x.dataset.q));
+fetch("/dashboard").then(r=>r.json()).then(d=>{if(d.length){dash.hidden=false;grid(dash,Object.keys(d[0]),d.map(Object.values))}});
+</script>

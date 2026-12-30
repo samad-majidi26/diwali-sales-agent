@@ -1,0 +1,6 @@
+agent-env
+__pycache__
+state
+data/*
+*.xlsx
+.env

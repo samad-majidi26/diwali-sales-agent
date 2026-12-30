@@ -1,0 +1,1001 @@
+User_ID,Cust_name,Product_ID,Gender,Age Group,Age,Marital_Status,State,Zone,Occupation,Product_Category,Orders,Amount
+189,Customer,P4,M,26-35,25,1,Maharashtra,Western,Healthcare,Clothing & Apparel,3,12004
+205,Customer,P2,M,26-35,25,0,Delhi,Southern,Healthcare,Food,1,1901
+302,Customer,P4,F,26-35,25,0,Karnataka,Western,Healthcare,Food,3,4068
+380,Customer,P1,M,36-45,18,1,Karnataka,Southern,Healthcare,Food,3,13530
+14,Customer,P1,M,18-25,30,0,Maharashtra,Southern,Healthcare,Food,1,637
+58,Customer,P1,M,26-35,21,0,Delhi,Western,Healthcare,Clothing & Apparel,1,18675
+329,Customer,P2,F,36-45,25,1,Delhi,Western,IT Sector,Clothing & Apparel,1,20926
+379,Customer,P3,M,26-35,21,1,Karnataka,Southern,Healthcare,Clothing & Apparel,1,23006
+100,Customer,P2,M,36-45,45,0,Maharashtra,Central,IT Sector,Food,3,395
+125,Customer,P1,F,36-45,30,1,Karnataka,Southern,IT Sector,Clothing & Apparel,3,6573
+347,Customer,P4,M,26-35,21,1,Maharashtra,Central,IT Sector,Food,1,9135
+169,Customer,P2,F,18-25,39,1,Maharashtra,Southern,IT Sector,Food,4,8216
+109,Customer,P4,M,26-35,20,0,Karnataka,Central,IT Sector,Food,2,20441
+331,Customer,P2,M,18-25,29,1,Karnataka,Western,Healthcare,Food,2,23043
+103,Customer,P3,M,26-35,35,0,Karnataka,Southern,Healthcare,Food,1,2395
+164,Customer,P3,F,18-25,22,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,19426
+257,Customer,P3,F,26-35,19,1,Delhi,Western,IT Sector,Clothing & Apparel,4,14565
+220,Customer,P2,M,18-25,22,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,4291
+35,Customer,P3,F,36-45,42,0,Karnataka,Southern,Healthcare,Food,4,13103
+11,Customer,P1,F,18-25,44,1,Delhi,Western,Healthcare,Food,1,23254
+346,Customer,P2,F,36-45,37,1,Maharashtra,Central,IT Sector,Food,2,16832
+301,Customer,P2,M,18-25,35,0,Karnataka,Southern,IT Sector,Clothing & Apparel,2,931
+335,Customer,P4,F,18-25,37,0,Maharashtra,Central,Healthcare,Clothing & Apparel,1,6307
+215,Customer,P2,M,26-35,26,1,Karnataka,Western,IT Sector,Clothing & Apparel,3,391
+327,Customer,P1,F,26-35,45,1,Delhi,Southern,Healthcare,Food,1,16261
+132,Customer,P3,F,26-35,41,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,4672
+181,Customer,P2,M,18-25,37,1,Karnataka,Central,Healthcare,Clothing & Apparel,1,14545
+315,Customer,P2,F,26-35,44,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,4788
+50,Customer,P4,F,18-25,20,1,Delhi,Western,IT Sector,Clothing & Apparel,3,4328
+121,Customer,P3,F,18-25,33,1,Karnataka,Southern,IT Sector,Food,1,7152
+50,Customer,P2,F,36-45,44,1,Karnataka,Central,Healthcare,Food,4,15368
+181,Customer,P3,F,26-35,30,1,Maharashtra,Western,IT Sector,Clothing & Apparel,4,14551
+390,Customer,P4,M,36-45,22,1,Karnataka,Southern,IT Sector,Clothing & Apparel,3,3735
+54,Customer,P4,M,18-25,28,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,22097
+153,Customer,P4,F,36-45,28,1,Maharashtra,Western,Healthcare,Clothing & Apparel,2,23170
+161,Customer,P3,M,18-25,28,0,Karnataka,Southern,IT Sector,Clothing & Apparel,3,10307
+361,Customer,P3,M,36-45,29,1,Delhi,Central,Healthcare,Clothing & Apparel,2,15115
+82,Customer,P2,M,36-45,42,1,Maharashtra,Central,IT Sector,Clothing & Apparel,3,5243
+201,Customer,P1,M,18-25,31,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,3,13601
+105,Customer,P2,M,36-45,37,0,Delhi,Western,Healthcare,Food,2,10985
+8,Customer,P2,M,18-25,26,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,2,16010
+300,Customer,P2,F,18-25,43,0,Delhi,Western,Healthcare,Food,3,3700
+25,Customer,P1,F,26-35,22,1,Karnataka,Western,IT Sector,Clothing & Apparel,1,2521
+112,Customer,P4,M,26-35,18,1,Karnataka,Southern,IT Sector,Food,4,21055
+199,Customer,P1,F,18-25,26,0,Karnataka,Western,IT Sector,Food,1,23599
+194,Customer,P1,F,18-25,21,0,Karnataka,Southern,Healthcare,Clothing & Apparel,4,8096
+47,Customer,P2,F,36-45,25,1,Delhi,Central,Healthcare,Food,4,6379
+392,Customer,P2,F,26-35,32,1,Karnataka,Southern,Healthcare,Clothing & Apparel,1,13918
+299,Customer,P1,M,26-35,35,1,Delhi,Western,Healthcare,Food,1,946
+384,Customer,P3,M,26-35,34,0,Delhi,Central,Healthcare,Food,3,22024
+37,Customer,P1,M,18-25,39,0,Karnataka,Southern,IT Sector,Food,1,20732
+290,Customer,P2,F,26-35,30,0,Karnataka,Southern,IT Sector,Clothing & Apparel,4,12122
+117,Customer,P1,M,26-35,35,1,Delhi,Central,Healthcare,Clothing & Apparel,4,1668
+216,Customer,P3,F,36-45,32,0,Delhi,Western,IT Sector,Food,1,11350
+370,Customer,P3,F,18-25,42,1,Karnataka,Southern,Healthcare,Clothing & Apparel,3,17864
+111,Customer,P2,M,26-35,43,0,Maharashtra,Western,IT Sector,Clothing & Apparel,3,14928
+290,Customer,P1,M,36-45,29,0,Karnataka,Western,IT Sector,Food,2,9398
+65,Customer,P2,F,18-25,33,1,Delhi,Southern,IT Sector,Clothing & Apparel,1,20885
+129,Customer,P4,F,18-25,23,1,Maharashtra,Southern,Healthcare,Food,1,1127
+388,Customer,P3,F,36-45,25,1,Maharashtra,Central,IT Sector,Food,1,2609
+169,Customer,P1,F,36-45,22,1,Maharashtra,Western,Healthcare,Food,1,15685
+206,Customer,P2,M,18-25,31,0,Maharashtra,Southern,Healthcare,Food,2,16417
+117,Customer,P3,M,36-45,25,1,Delhi,Western,Healthcare,Clothing & Apparel,2,7571
+47,Customer,P3,F,26-35,26,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,8244
+170,Customer,P1,F,18-25,34,0,Maharashtra,Western,IT Sector,Clothing & Apparel,2,5404
+249,Customer,P3,M,26-35,35,0,Karnataka,Central,IT Sector,Food,3,3810
+182,Customer,P1,F,18-25,19,1,Maharashtra,Western,IT Sector,Food,1,17273
+310,Customer,P1,F,36-45,34,1,Karnataka,Western,IT Sector,Clothing & Apparel,3,21542
+145,Customer,P3,M,26-35,39,0,Maharashtra,Central,IT Sector,Clothing & Apparel,1,19981
+245,Customer,P2,F,18-25,37,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,22163
+309,Customer,P3,M,26-35,27,0,Delhi,Southern,Healthcare,Food,3,10034
+367,Customer,P4,F,26-35,45,0,Delhi,Southern,IT Sector,Food,3,3498
+171,Customer,P2,F,36-45,45,0,Maharashtra,Western,IT Sector,Clothing & Apparel,2,8564
+16,Customer,P4,F,26-35,31,1,Maharashtra,Western,IT Sector,Food,3,11594
+287,Customer,P3,M,36-45,33,1,Karnataka,Southern,IT Sector,Food,3,13721
+211,Customer,P4,M,26-35,19,0,Karnataka,Central,Healthcare,Clothing & Apparel,2,23877
+348,Customer,P4,M,18-25,25,0,Delhi,Southern,IT Sector,Clothing & Apparel,1,12610
+184,Customer,P1,M,36-45,31,0,Karnataka,Western,Healthcare,Food,3,17033
+147,Customer,P2,F,26-35,37,0,Maharashtra,Central,Healthcare,Clothing & Apparel,2,21182
+25,Customer,P4,F,18-25,32,1,Delhi,Central,IT Sector,Clothing & Apparel,3,9843
+183,Customer,P4,F,18-25,19,1,Karnataka,Western,Healthcare,Food,1,7951
+256,Customer,P4,M,26-35,40,1,Maharashtra,Southern,IT Sector,Food,3,4286
+308,Customer,P4,F,18-25,21,0,Delhi,Western,IT Sector,Food,2,12376
+341,Customer,P4,F,36-45,43,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,23663
+86,Customer,P1,F,18-25,39,0,Karnataka,Western,IT Sector,Clothing & Apparel,2,15939
+237,Customer,P3,M,18-25,22,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,14710
+321,Customer,P1,M,36-45,35,1,Maharashtra,Central,Healthcare,Clothing & Apparel,4,7207
+104,Customer,P3,F,26-35,42,0,Karnataka,Southern,IT Sector,Clothing & Apparel,4,9433
+138,Customer,P4,F,36-45,23,1,Karnataka,Southern,IT Sector,Food,3,17818
+336,Customer,P3,M,18-25,22,1,Delhi,Western,Healthcare,Clothing & Apparel,4,6150
+233,Customer,P4,F,26-35,44,1,Karnataka,Western,Healthcare,Clothing & Apparel,3,11875
+204,Customer,P3,M,26-35,34,1,Delhi,Western,IT Sector,Clothing & Apparel,1,22583
+269,Customer,P2,M,36-45,45,1,Delhi,Central,IT Sector,Clothing & Apparel,3,12499
+204,Customer,P4,M,26-35,18,1,Karnataka,Western,Healthcare,Food,2,15720
+392,Customer,P1,M,36-45,29,0,Delhi,Southern,Healthcare,Food,1,14602
+301,Customer,P3,F,36-45,41,0,Karnataka,Southern,IT Sector,Clothing & Apparel,1,404
+22,Customer,P4,M,18-25,29,0,Delhi,Western,IT Sector,Food,2,17146
+60,Customer,P1,F,26-35,29,1,Karnataka,Central,IT Sector,Food,4,15345
+218,Customer,P3,F,18-25,22,1,Delhi,Western,IT Sector,Food,2,22421
+328,Customer,P1,F,18-25,24,0,Karnataka,Central,IT Sector,Food,2,18587
+28,Customer,P4,M,26-35,22,1,Karnataka,Southern,IT Sector,Food,4,22870
+273,Customer,P4,M,18-25,44,1,Karnataka,Western,IT Sector,Clothing & Apparel,1,12142
+304,Customer,P3,M,36-45,29,1,Maharashtra,Western,IT Sector,Food,4,6245
+315,Customer,P4,M,26-35,20,0,Delhi,Western,IT Sector,Clothing & Apparel,4,3228
+349,Customer,P3,F,26-35,43,1,Delhi,Western,IT Sector,Food,1,16173
+77,Customer,P1,M,18-25,27,1,Karnataka,Western,IT Sector,Food,1,9084
+222,Customer,P2,F,18-25,30,0,Karnataka,Western,Healthcare,Clothing & Apparel,1,13706
+321,Customer,P4,F,18-25,31,1,Delhi,Southern,Healthcare,Food,1,11609
+143,Customer,P2,M,36-45,35,0,Karnataka,Southern,Healthcare,Food,4,9710
+77,Customer,P2,M,26-35,25,0,Karnataka,Western,Healthcare,Food,3,13069
+192,Customer,P3,M,36-45,31,1,Delhi,Western,Healthcare,Food,1,12991
+33,Customer,P3,M,18-25,28,1,Maharashtra,Central,Healthcare,Food,3,2550
+88,Customer,P2,M,36-45,44,0,Delhi,Central,Healthcare,Clothing & Apparel,1,9637
+342,Customer,P2,M,36-45,41,1,Delhi,Western,IT Sector,Food,2,8310
+267,Customer,P4,F,26-35,33,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,2,12420
+344,Customer,P1,F,18-25,23,1,Delhi,Southern,IT Sector,Food,3,11627
+336,Customer,P2,M,26-35,36,0,Delhi,Western,Healthcare,Food,3,21004
+350,Customer,P1,F,26-35,33,1,Delhi,Central,Healthcare,Food,1,5745
+124,Customer,P2,F,36-45,23,0,Delhi,Southern,Healthcare,Clothing & Apparel,3,11075
+189,Customer,P1,M,36-45,23,0,Delhi,Central,IT Sector,Food,2,1455
+247,Customer,P2,F,26-35,27,1,Karnataka,Western,Healthcare,Clothing & Apparel,3,20244
+110,Customer,P1,F,36-45,35,0,Karnataka,Southern,Healthcare,Clothing & Apparel,3,2164
+367,Customer,P3,F,36-45,20,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,2,624
+3,Customer,P1,M,18-25,25,0,Maharashtra,Western,Healthcare,Clothing & Apparel,4,12319
+335,Customer,P1,M,36-45,43,1,Karnataka,Central,IT Sector,Clothing & Apparel,4,12117
+258,Customer,P1,M,26-35,26,0,Maharashtra,Southern,Healthcare,Food,3,570
+102,Customer,P1,F,18-25,43,0,Delhi,Southern,IT Sector,Food,4,11591
+288,Customer,P4,M,36-45,32,0,Delhi,Southern,IT Sector,Clothing & Apparel,3,3321
+165,Customer,P3,M,26-35,24,1,Maharashtra,Western,Healthcare,Food,2,14753
+334,Customer,P3,M,36-45,25,1,Karnataka,Southern,IT Sector,Food,3,7266
+399,Customer,P2,M,26-35,31,0,Maharashtra,Southern,IT Sector,Clothing & Apparel,2,9262
+113,Customer,P1,F,36-45,38,0,Karnataka,Central,IT Sector,Food,2,9291
+188,Customer,P3,M,26-35,23,1,Karnataka,Southern,IT Sector,Clothing & Apparel,3,891
+86,Customer,P3,F,18-25,24,0,Maharashtra,Western,Healthcare,Clothing & Apparel,4,10632
+277,Customer,P3,M,18-25,22,1,Karnataka,Central,Healthcare,Food,2,1156
+256,Customer,P3,F,36-45,41,1,Karnataka,Southern,IT Sector,Food,3,9958
+337,Customer,P3,F,26-35,28,0,Karnataka,Southern,Healthcare,Clothing & Apparel,1,15459
+322,Customer,P2,F,18-25,37,1,Karnataka,Central,IT Sector,Food,2,1905
+390,Customer,P1,F,26-35,29,1,Delhi,Southern,Healthcare,Clothing & Apparel,2,19590
+385,Customer,P1,F,26-35,21,0,Karnataka,Central,Healthcare,Clothing & Apparel,1,21691
+358,Customer,P1,F,26-35,30,1,Delhi,Central,IT Sector,Clothing & Apparel,4,21510
+61,Customer,P2,M,18-25,32,0,Delhi,Southern,Healthcare,Food,1,20451
+17,Customer,P3,M,36-45,37,1,Delhi,Central,IT Sector,Food,1,14270
+193,Customer,P4,F,26-35,19,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,1,9714
+138,Customer,P2,F,36-45,22,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,3,11856
+357,Customer,P2,F,36-45,22,0,Delhi,Southern,Healthcare,Clothing & Apparel,3,21442
+318,Customer,P4,M,18-25,36,1,Karnataka,Southern,Healthcare,Clothing & Apparel,2,19601
+169,Customer,P3,F,36-45,26,0,Karnataka,Central,Healthcare,Food,4,20964
+230,Customer,P2,F,26-35,33,0,Karnataka,Western,Healthcare,Clothing & Apparel,2,13294
+236,Customer,P4,F,18-25,37,1,Karnataka,Central,Healthcare,Clothing & Apparel,4,21188
+356,Customer,P3,M,36-45,38,1,Delhi,Western,Healthcare,Clothing & Apparel,2,22627
+10,Customer,P1,M,36-45,35,1,Delhi,Southern,Healthcare,Clothing & Apparel,3,6171
+196,Customer,P4,F,36-45,27,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,5328
+269,Customer,P3,M,18-25,32,1,Maharashtra,Southern,IT Sector,Food,2,12262
+181,Customer,P1,F,18-25,24,0,Delhi,Central,IT Sector,Food,2,1356
+367,Customer,P2,F,36-45,23,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,23302
+380,Customer,P3,M,18-25,44,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,2,7935
+330,Customer,P4,F,36-45,26,1,Delhi,Western,Healthcare,Food,4,12611
+186,Customer,P2,F,26-35,18,1,Maharashtra,Southern,Healthcare,Food,2,19613
+354,Customer,P2,F,36-45,37,0,Karnataka,Western,Healthcare,Food,3,19960
+30,Customer,P3,F,36-45,43,1,Karnataka,Western,IT Sector,Food,2,12060
+264,Customer,P3,M,26-35,31,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,1,13059
+107,Customer,P3,F,26-35,35,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,2435
+98,Customer,P2,M,26-35,27,1,Maharashtra,Southern,IT Sector,Food,2,21305
+272,Customer,P1,F,36-45,26,0,Karnataka,Central,IT Sector,Food,3,8842
+307,Customer,P4,M,18-25,19,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,1,12387
+355,Customer,P4,M,26-35,21,1,Maharashtra,Central,IT Sector,Food,4,13682
+85,Customer,P4,M,26-35,19,1,Karnataka,Western,Healthcare,Clothing & Apparel,4,18611
+348,Customer,P1,F,36-45,23,1,Delhi,Southern,IT Sector,Food,4,18513
+332,Customer,P3,M,36-45,43,1,Karnataka,Western,IT Sector,Clothing & Apparel,4,2936
+126,Customer,P2,M,18-25,45,0,Maharashtra,Central,IT Sector,Clothing & Apparel,3,20002
+26,Customer,P4,M,36-45,29,0,Karnataka,Central,Healthcare,Clothing & Apparel,1,14403
+308,Customer,P3,M,18-25,32,0,Maharashtra,Central,Healthcare,Food,4,16354
+330,Customer,P3,F,26-35,42,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,888
+184,Customer,P3,M,36-45,33,0,Delhi,Central,IT Sector,Food,1,1697
+66,Customer,P4,F,36-45,24,0,Maharashtra,Western,IT Sector,Clothing & Apparel,4,14600
+59,Customer,P1,M,18-25,35,0,Maharashtra,Central,IT Sector,Clothing & Apparel,4,3903
+150,Customer,P4,M,26-35,34,1,Delhi,Central,Healthcare,Food,3,15079
+303,Customer,P2,M,36-45,26,1,Maharashtra,Central,IT Sector,Clothing & Apparel,2,7673
+127,Customer,P2,M,36-45,25,1,Karnataka,Western,Healthcare,Clothing & Apparel,4,22276
+13,Customer,P2,F,36-45,45,0,Karnataka,Southern,Healthcare,Clothing & Apparel,1,19535
+276,Customer,P4,F,26-35,42,1,Delhi,Southern,Healthcare,Clothing & Apparel,4,4086
+297,Customer,P1,M,26-35,20,0,Delhi,Southern,Healthcare,Food,4,2489
+72,Customer,P2,M,18-25,24,1,Maharashtra,Western,Healthcare,Clothing & Apparel,2,22404
+224,Customer,P4,F,18-25,33,1,Karnataka,Southern,Healthcare,Food,1,15472
+159,Customer,P2,M,36-45,33,1,Delhi,Southern,Healthcare,Clothing & Apparel,2,21385
+200,Customer,P1,M,18-25,20,0,Karnataka,Western,IT Sector,Clothing & Apparel,4,21173
+3,Customer,P1,F,18-25,45,0,Maharashtra,Western,IT Sector,Food,1,13614
+254,Customer,P4,F,36-45,24,1,Maharashtra,Central,Healthcare,Clothing & Apparel,1,7580
+105,Customer,P4,M,36-45,38,1,Karnataka,Western,Healthcare,Clothing & Apparel,2,1956
+222,Customer,P3,M,36-45,44,0,Karnataka,Southern,Healthcare,Food,2,2904
+169,Customer,P2,F,26-35,33,0,Maharashtra,Central,IT Sector,Clothing & Apparel,1,22371
+244,Customer,P1,F,18-25,37,1,Karnataka,Western,IT Sector,Food,3,5604
+43,Customer,P3,F,18-25,28,0,Delhi,Central,Healthcare,Food,4,13411
+146,Customer,P4,F,26-35,18,1,Delhi,Southern,Healthcare,Food,1,7831
+253,Customer,P1,F,18-25,32,1,Maharashtra,Western,Healthcare,Clothing & Apparel,3,6384
+307,Customer,P1,F,18-25,30,0,Karnataka,Western,Healthcare,Clothing & Apparel,3,12564
+152,Customer,P2,M,26-35,18,0,Maharashtra,Central,Healthcare,Clothing & Apparel,4,13491
+10,Customer,P2,F,26-35,41,0,Karnataka,Southern,Healthcare,Clothing & Apparel,1,20542
+290,Customer,P2,M,18-25,21,0,Delhi,Central,IT Sector,Food,2,11217
+202,Customer,P2,F,36-45,39,1,Karnataka,Central,Healthcare,Food,2,18917
+261,Customer,P1,M,18-25,25,0,Maharashtra,Southern,IT Sector,Food,3,2497
+64,Customer,P4,M,18-25,19,0,Maharashtra,Central,Healthcare,Food,3,21374
+173,Customer,P1,M,26-35,19,1,Maharashtra,Western,Healthcare,Food,4,12019
+353,Customer,P3,M,26-35,40,0,Karnataka,Southern,Healthcare,Clothing & Apparel,4,22629
+347,Customer,P4,F,26-35,24,1,Delhi,Southern,Healthcare,Food,1,1373
+127,Customer,P2,F,18-25,39,1,Karnataka,Southern,Healthcare,Food,4,14504
+253,Customer,P4,M,36-45,29,1,Karnataka,Southern,Healthcare,Food,2,2232
+34,Customer,P4,F,36-45,45,0,Maharashtra,Southern,IT Sector,Clothing & Apparel,1,7236
+324,Customer,P1,F,18-25,42,1,Delhi,Central,IT Sector,Clothing & Apparel,2,18744
+107,Customer,P1,F,36-45,45,0,Delhi,Southern,IT Sector,Food,1,16836
+137,Customer,P1,F,36-45,43,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,10704
+386,Customer,P1,M,18-25,20,1,Delhi,Central,Healthcare,Food,2,2250
+217,Customer,P2,M,26-35,18,0,Maharashtra,Western,Healthcare,Food,4,23224
+349,Customer,P1,M,36-45,24,0,Delhi,Western,IT Sector,Clothing & Apparel,4,19691
+79,Customer,P1,M,36-45,30,0,Maharashtra,Central,Healthcare,Clothing & Apparel,1,18289
+303,Customer,P3,F,18-25,39,1,Delhi,Southern,IT Sector,Food,1,2302
+398,Customer,P3,M,18-25,37,1,Delhi,Western,Healthcare,Food,4,4476
+31,Customer,P4,M,36-45,29,0,Maharashtra,Southern,Healthcare,Food,1,12443
+98,Customer,P2,M,18-25,39,0,Delhi,Central,Healthcare,Food,3,14025
+59,Customer,P2,M,18-25,27,1,Maharashtra,Southern,Healthcare,Food,1,2156
+103,Customer,P3,M,26-35,22,1,Karnataka,Central,IT Sector,Food,1,20006
+125,Customer,P3,F,36-45,38,1,Karnataka,Central,IT Sector,Clothing & Apparel,4,23816
+30,Customer,P4,M,18-25,18,1,Maharashtra,Western,Healthcare,Clothing & Apparel,3,6026
+359,Customer,P3,M,36-45,33,1,Delhi,Southern,Healthcare,Clothing & Apparel,1,18523
+103,Customer,P4,M,26-35,24,1,Maharashtra,Central,IT Sector,Clothing & Apparel,4,11648
+368,Customer,P1,F,26-35,42,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,4,22089
+305,Customer,P4,M,36-45,26,1,Maharashtra,Western,IT Sector,Clothing & Apparel,2,23048
+69,Customer,P2,M,26-35,35,1,Karnataka,Central,Healthcare,Food,1,14283
+279,Customer,P4,F,36-45,23,1,Maharashtra,Central,Healthcare,Food,2,9601
+309,Customer,P1,F,26-35,45,0,Karnataka,Central,IT Sector,Food,4,18661
+52,Customer,P3,M,18-25,24,0,Karnataka,Southern,Healthcare,Clothing & Apparel,2,9506
+52,Customer,P3,F,36-45,36,1,Maharashtra,Western,IT Sector,Clothing & Apparel,3,19726
+151,Customer,P3,F,18-25,36,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,7554
+28,Customer,P1,M,36-45,44,1,Delhi,Western,Healthcare,Food,3,15006
+168,Customer,P1,M,18-25,24,0,Delhi,Southern,Healthcare,Food,3,18872
+192,Customer,P1,M,18-25,25,0,Karnataka,Southern,Healthcare,Food,2,15248
+266,Customer,P1,F,18-25,23,0,Karnataka,Central,Healthcare,Food,4,12522
+229,Customer,P3,F,36-45,40,1,Maharashtra,Western,Healthcare,Food,3,4304
+182,Customer,P3,M,26-35,25,0,Delhi,Western,IT Sector,Clothing & Apparel,4,9039
+88,Customer,P2,M,26-35,38,0,Karnataka,Western,IT Sector,Food,1,832
+235,Customer,P4,F,18-25,30,0,Maharashtra,Western,IT Sector,Clothing & Apparel,1,22180
+182,Customer,P2,F,18-25,42,1,Maharashtra,Southern,Healthcare,Food,2,15355
+336,Customer,P2,F,18-25,23,1,Karnataka,Western,Healthcare,Food,3,22482
+279,Customer,P1,F,36-45,31,0,Karnataka,Southern,Healthcare,Clothing & Apparel,1,19236
+290,Customer,P1,F,18-25,31,1,Karnataka,Western,IT Sector,Food,3,16973
+229,Customer,P4,M,36-45,20,0,Maharashtra,Western,IT Sector,Clothing & Apparel,4,14933
+146,Customer,P1,F,26-35,44,0,Delhi,Southern,Healthcare,Food,2,4560
+113,Customer,P1,F,26-35,29,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,15459
+179,Customer,P4,F,36-45,41,0,Maharashtra,Western,IT Sector,Food,4,14552
+229,Customer,P4,M,18-25,32,1,Delhi,Western,Healthcare,Clothing & Apparel,3,10896
+147,Customer,P1,F,18-25,39,0,Karnataka,Southern,Healthcare,Clothing & Apparel,2,6235
+59,Customer,P3,F,26-35,35,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,2216
+44,Customer,P1,M,36-45,44,0,Delhi,Southern,Healthcare,Food,4,17785
+18,Customer,P3,M,36-45,20,1,Delhi,Western,IT Sector,Clothing & Apparel,2,14762
+82,Customer,P2,M,18-25,43,0,Delhi,Central,IT Sector,Clothing & Apparel,4,14494
+163,Customer,P2,F,26-35,44,1,Maharashtra,Southern,IT Sector,Food,2,20103
+114,Customer,P3,F,36-45,33,0,Maharashtra,Central,IT Sector,Clothing & Apparel,4,18217
+71,Customer,P4,M,18-25,38,0,Maharashtra,Western,IT Sector,Clothing & Apparel,1,5127
+126,Customer,P4,F,36-45,37,1,Maharashtra,Central,Healthcare,Clothing & Apparel,2,14259
+286,Customer,P1,F,18-25,37,0,Karnataka,Western,IT Sector,Clothing & Apparel,4,2376
+125,Customer,P1,F,26-35,27,0,Karnataka,Southern,Healthcare,Food,2,16884
+367,Customer,P4,M,36-45,35,0,Delhi,Southern,Healthcare,Food,4,9381
+231,Customer,P3,M,36-45,33,1,Delhi,Central,IT Sector,Food,3,23248
+56,Customer,P2,M,18-25,38,0,Karnataka,Central,IT Sector,Clothing & Apparel,4,1373
+388,Customer,P3,M,26-35,43,1,Delhi,Southern,IT Sector,Clothing & Apparel,2,11915
+352,Customer,P4,F,36-45,21,0,Karnataka,Western,Healthcare,Food,4,12007
+310,Customer,P2,F,36-45,32,1,Maharashtra,Western,Healthcare,Clothing & Apparel,2,22274
+63,Customer,P1,F,18-25,19,0,Delhi,Central,IT Sector,Clothing & Apparel,4,2703
+316,Customer,P3,M,36-45,29,1,Delhi,Western,Healthcare,Clothing & Apparel,1,8800
+280,Customer,P4,F,36-45,19,0,Delhi,Central,IT Sector,Food,4,7334
+303,Customer,P4,M,26-35,36,0,Maharashtra,Western,Healthcare,Food,4,5110
+285,Customer,P3,F,36-45,29,1,Maharashtra,Central,IT Sector,Food,4,11869
+239,Customer,P1,F,18-25,31,1,Maharashtra,Western,IT Sector,Clothing & Apparel,3,23919
+137,Customer,P2,F,26-35,40,0,Maharashtra,Southern,Healthcare,Food,4,21164
+367,Customer,P2,M,18-25,20,0,Maharashtra,Western,Healthcare,Food,4,16081
+392,Customer,P3,F,18-25,33,1,Maharashtra,Central,Healthcare,Clothing & Apparel,4,19934
+276,Customer,P1,F,26-35,28,0,Maharashtra,Western,IT Sector,Food,3,1964
+143,Customer,P1,M,26-35,26,0,Delhi,Central,Healthcare,Clothing & Apparel,4,8921
+200,Customer,P3,M,18-25,21,1,Maharashtra,Central,Healthcare,Clothing & Apparel,1,21173
+224,Customer,P1,F,36-45,20,0,Karnataka,Western,Healthcare,Clothing & Apparel,2,22611
+31,Customer,P4,M,18-25,43,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,4,17338
+36,Customer,P2,M,18-25,21,0,Maharashtra,Central,IT Sector,Food,1,17792
+195,Customer,P4,F,36-45,38,0,Maharashtra,Western,IT Sector,Food,1,579
+225,Customer,P1,F,36-45,26,0,Karnataka,Southern,Healthcare,Clothing & Apparel,2,13352
+85,Customer,P2,M,36-45,30,0,Maharashtra,Southern,IT Sector,Food,1,12085
+106,Customer,P4,M,26-35,35,0,Karnataka,Southern,Healthcare,Clothing & Apparel,4,997
+53,Customer,P2,M,26-35,19,0,Delhi,Central,Healthcare,Food,4,23996
+366,Customer,P1,M,26-35,24,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,7094
+202,Customer,P3,M,36-45,21,0,Delhi,Southern,Healthcare,Food,3,9906
+110,Customer,P3,M,18-25,18,0,Delhi,Southern,IT Sector,Clothing & Apparel,2,1580
+314,Customer,P2,F,26-35,25,0,Maharashtra,Western,Healthcare,Clothing & Apparel,3,22740
+383,Customer,P4,F,36-45,27,1,Karnataka,Western,IT Sector,Clothing & Apparel,4,9930
+118,Customer,P1,M,26-35,32,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,4,10637
+359,Customer,P3,M,26-35,31,1,Karnataka,Southern,IT Sector,Clothing & Apparel,1,12873
+307,Customer,P3,F,36-45,20,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,19300
+317,Customer,P4,F,36-45,26,1,Karnataka,Central,IT Sector,Clothing & Apparel,3,22556
+210,Customer,P4,M,26-35,28,1,Maharashtra,Central,Healthcare,Food,2,20771
+364,Customer,P4,F,36-45,23,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,4,4162
+60,Customer,P4,M,18-25,23,0,Karnataka,Central,Healthcare,Clothing & Apparel,3,14150
+36,Customer,P1,F,36-45,28,0,Maharashtra,Western,IT Sector,Food,4,10549
+386,Customer,P4,F,18-25,20,0,Karnataka,Western,Healthcare,Clothing & Apparel,2,12422
+196,Customer,P1,M,18-25,20,1,Delhi,Western,Healthcare,Food,4,7457
+161,Customer,P2,F,26-35,21,1,Delhi,Central,IT Sector,Food,3,18731
+292,Customer,P2,F,18-25,36,1,Maharashtra,Western,Healthcare,Food,3,4730
+118,Customer,P2,F,18-25,21,0,Maharashtra,Central,IT Sector,Clothing & Apparel,1,8039
+255,Customer,P1,F,26-35,26,1,Maharashtra,Western,Healthcare,Clothing & Apparel,4,7281
+338,Customer,P1,M,36-45,41,1,Maharashtra,Central,IT Sector,Clothing & Apparel,3,11631
+321,Customer,P2,M,18-25,42,1,Delhi,Central,Healthcare,Clothing & Apparel,1,17291
+50,Customer,P2,F,18-25,23,0,Delhi,Southern,Healthcare,Food,1,11025
+387,Customer,P1,F,26-35,41,1,Karnataka,Western,IT Sector,Clothing & Apparel,2,22502
+293,Customer,P4,F,36-45,21,0,Delhi,Southern,IT Sector,Clothing & Apparel,1,20508
+279,Customer,P1,F,18-25,32,0,Maharashtra,Western,IT Sector,Food,4,12217
+75,Customer,P1,M,36-45,41,1,Maharashtra,Central,Healthcare,Food,4,22133
+369,Customer,P4,M,26-35,28,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,2,20044
+157,Customer,P4,M,26-35,44,1,Delhi,Central,IT Sector,Food,3,4410
+376,Customer,P4,M,26-35,31,0,Maharashtra,Western,Healthcare,Clothing & Apparel,3,4240
+93,Customer,P3,F,18-25,38,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,1,20531
+38,Customer,P3,M,26-35,41,0,Karnataka,Western,IT Sector,Clothing & Apparel,2,10190
+336,Customer,P1,F,36-45,20,1,Delhi,Western,IT Sector,Clothing & Apparel,3,8501
+233,Customer,P4,M,18-25,23,0,Delhi,Western,Healthcare,Food,4,15519
+156,Customer,P3,M,26-35,21,1,Maharashtra,Western,Healthcare,Clothing & Apparel,2,10606
+390,Customer,P4,M,26-35,30,0,Maharashtra,Southern,IT Sector,Food,2,8460
+389,Customer,P4,F,36-45,22,0,Delhi,Southern,IT Sector,Food,1,1512
+5,Customer,P4,F,36-45,32,1,Delhi,Western,Healthcare,Clothing & Apparel,1,8947
+250,Customer,P4,M,18-25,20,0,Delhi,Central,IT Sector,Food,4,17618
+323,Customer,P1,F,36-45,32,0,Karnataka,Southern,IT Sector,Food,4,20718
+277,Customer,P1,M,18-25,31,0,Delhi,Central,IT Sector,Food,1,13510
+240,Customer,P3,M,26-35,41,0,Maharashtra,Southern,IT Sector,Food,3,21638
+209,Customer,P4,F,36-45,19,0,Maharashtra,Western,IT Sector,Food,1,8675
+213,Customer,P4,M,36-45,27,1,Maharashtra,Southern,Healthcare,Food,4,10708
+124,Customer,P4,F,18-25,40,1,Delhi,Western,Healthcare,Food,2,10496
+58,Customer,P4,F,26-35,44,1,Karnataka,Western,IT Sector,Clothing & Apparel,3,8220
+158,Customer,P1,F,18-25,29,1,Maharashtra,Western,IT Sector,Food,1,21840
+278,Customer,P4,F,26-35,33,0,Maharashtra,Central,IT Sector,Food,3,7394
+376,Customer,P2,F,36-45,23,1,Delhi,Southern,Healthcare,Food,1,4867
+385,Customer,P1,M,18-25,33,1,Delhi,Southern,IT Sector,Food,4,15117
+81,Customer,P4,M,36-45,20,1,Karnataka,Southern,Healthcare,Clothing & Apparel,3,10907
+12,Customer,P3,F,36-45,21,1,Karnataka,Central,Healthcare,Clothing & Apparel,2,12148
+395,Customer,P2,M,18-25,33,0,Maharashtra,Central,IT Sector,Food,1,12731
+268,Customer,P2,M,18-25,31,1,Karnataka,Southern,IT Sector,Clothing & Apparel,1,20761
+303,Customer,P2,M,26-35,39,1,Delhi,Western,Healthcare,Clothing & Apparel,3,20564
+325,Customer,P3,M,26-35,18,1,Maharashtra,Central,Healthcare,Food,3,4569
+144,Customer,P3,F,36-45,34,0,Maharashtra,Central,IT Sector,Food,1,22374
+346,Customer,P2,M,36-45,34,1,Maharashtra,Central,IT Sector,Clothing & Apparel,1,12273
+256,Customer,P1,F,26-35,24,1,Karnataka,Western,IT Sector,Clothing & Apparel,4,6355
+257,Customer,P2,F,26-35,32,0,Maharashtra,Central,IT Sector,Food,2,22614
+153,Customer,P2,M,26-35,40,1,Delhi,Western,Healthcare,Clothing & Apparel,1,2097
+138,Customer,P4,F,18-25,22,1,Maharashtra,Western,Healthcare,Clothing & Apparel,1,15491
+153,Customer,P2,M,26-35,32,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,4396
+285,Customer,P2,M,26-35,37,0,Delhi,Western,Healthcare,Food,4,7384
+202,Customer,P3,M,36-45,34,1,Maharashtra,Central,IT Sector,Food,3,1568
+9,Customer,P1,M,18-25,36,1,Delhi,Central,Healthcare,Food,2,20070
+7,Customer,P3,M,18-25,43,1,Karnataka,Western,Healthcare,Clothing & Apparel,2,8988
+77,Customer,P2,F,26-35,41,0,Karnataka,Central,IT Sector,Food,1,11933
+197,Customer,P3,M,26-35,36,1,Maharashtra,Central,Healthcare,Clothing & Apparel,4,5941
+240,Customer,P3,M,18-25,43,0,Maharashtra,Central,IT Sector,Clothing & Apparel,1,5335
+388,Customer,P2,M,18-25,21,0,Delhi,Central,Healthcare,Food,2,203
+311,Customer,P2,M,26-35,42,1,Karnataka,Western,IT Sector,Food,2,4127
+114,Customer,P4,F,26-35,37,1,Maharashtra,Western,IT Sector,Clothing & Apparel,2,20577
+206,Customer,P4,F,18-25,23,1,Karnataka,Southern,IT Sector,Food,1,15829
+299,Customer,P4,F,18-25,26,1,Karnataka,Southern,Healthcare,Clothing & Apparel,2,21075
+354,Customer,P3,F,26-35,40,0,Delhi,Central,Healthcare,Clothing & Apparel,1,23789
+177,Customer,P4,M,36-45,40,0,Maharashtra,Central,IT Sector,Clothing & Apparel,2,3739
+286,Customer,P4,M,26-35,18,0,Maharashtra,Southern,IT Sector,Food,3,15192
+84,Customer,P2,M,26-35,33,0,Maharashtra,Southern,IT Sector,Food,3,6306
+184,Customer,P4,M,26-35,31,0,Karnataka,Southern,IT Sector,Food,3,3974
+362,Customer,P3,F,18-25,33,0,Delhi,Western,Healthcare,Food,1,23542
+153,Customer,P4,M,26-35,41,0,Delhi,Central,Healthcare,Clothing & Apparel,3,3669
+7,Customer,P2,M,26-35,21,1,Karnataka,Central,IT Sector,Food,2,18714
+315,Customer,P2,F,36-45,45,1,Delhi,Central,Healthcare,Food,1,15719
+122,Customer,P2,M,26-35,18,0,Delhi,Southern,Healthcare,Clothing & Apparel,1,12826
+176,Customer,P1,F,18-25,40,1,Maharashtra,Central,IT Sector,Clothing & Apparel,1,3751
+399,Customer,P3,F,26-35,45,1,Karnataka,Southern,IT Sector,Clothing & Apparel,2,8150
+155,Customer,P4,M,36-45,26,1,Delhi,Central,Healthcare,Clothing & Apparel,4,19320
+105,Customer,P4,F,18-25,18,0,Delhi,Southern,Healthcare,Food,4,13379
+94,Customer,P2,M,18-25,40,1,Delhi,Central,IT Sector,Clothing & Apparel,1,12590
+339,Customer,P4,M,26-35,19,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,18173
+86,Customer,P3,F,36-45,20,1,Delhi,Central,IT Sector,Clothing & Apparel,4,3687
+242,Customer,P2,M,26-35,30,0,Karnataka,Central,IT Sector,Food,4,2921
+95,Customer,P3,F,36-45,22,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,2,5687
+322,Customer,P1,F,18-25,44,1,Maharashtra,Central,Healthcare,Clothing & Apparel,4,2992
+287,Customer,P4,M,36-45,42,1,Delhi,Central,IT Sector,Clothing & Apparel,2,18712
+252,Customer,P4,M,18-25,33,1,Karnataka,Southern,IT Sector,Clothing & Apparel,1,1888
+170,Customer,P3,F,36-45,43,0,Maharashtra,Central,IT Sector,Food,2,12830
+145,Customer,P3,M,26-35,45,1,Delhi,Southern,Healthcare,Clothing & Apparel,1,6206
+379,Customer,P4,F,26-35,39,1,Delhi,Southern,Healthcare,Clothing & Apparel,3,6636
+304,Customer,P4,M,18-25,38,0,Maharashtra,Central,IT Sector,Clothing & Apparel,4,21757
+157,Customer,P2,F,36-45,39,0,Karnataka,Western,Healthcare,Food,4,20519
+11,Customer,P1,M,36-45,40,0,Maharashtra,Western,IT Sector,Food,1,1637
+52,Customer,P4,M,18-25,38,0,Delhi,Southern,Healthcare,Clothing & Apparel,1,10093
+179,Customer,P4,F,18-25,40,1,Delhi,Western,Healthcare,Clothing & Apparel,4,13788
+184,Customer,P3,F,36-45,21,1,Delhi,Central,IT Sector,Food,1,19912
+149,Customer,P2,F,18-25,44,1,Karnataka,Western,IT Sector,Food,1,18703
+393,Customer,P1,F,18-25,43,0,Delhi,Southern,IT Sector,Clothing & Apparel,1,10639
+191,Customer,P2,M,26-35,45,1,Maharashtra,Central,Healthcare,Clothing & Apparel,1,9268
+317,Customer,P4,M,18-25,19,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,2,23058
+51,Customer,P2,M,18-25,27,1,Maharashtra,Western,Healthcare,Food,2,22375
+150,Customer,P1,M,36-45,31,1,Delhi,Central,Healthcare,Clothing & Apparel,4,16669
+89,Customer,P4,M,26-35,37,0,Karnataka,Central,Healthcare,Food,3,10118
+58,Customer,P4,F,26-35,20,0,Maharashtra,Western,Healthcare,Clothing & Apparel,3,23668
+225,Customer,P4,F,18-25,32,0,Delhi,Central,Healthcare,Clothing & Apparel,4,19933
+57,Customer,P3,M,18-25,40,1,Delhi,Western,Healthcare,Clothing & Apparel,3,1119
+155,Customer,P1,F,18-25,45,0,Karnataka,Central,Healthcare,Food,1,3611
+274,Customer,P4,F,18-25,28,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,2099
+316,Customer,P2,F,18-25,34,1,Delhi,Central,IT Sector,Clothing & Apparel,1,17136
+224,Customer,P4,M,18-25,40,1,Maharashtra,Central,IT Sector,Food,2,22913
+242,Customer,P3,M,36-45,29,1,Karnataka,Southern,IT Sector,Clothing & Apparel,4,5849
+118,Customer,P4,F,36-45,34,1,Delhi,Southern,IT Sector,Food,4,1519
+344,Customer,P1,F,18-25,18,1,Delhi,Western,Healthcare,Clothing & Apparel,2,10484
+74,Customer,P4,M,26-35,32,0,Maharashtra,Western,IT Sector,Clothing & Apparel,3,8790
+293,Customer,P1,M,18-25,38,1,Delhi,Southern,IT Sector,Clothing & Apparel,3,13630
+36,Customer,P1,F,36-45,38,1,Maharashtra,Central,Healthcare,Clothing & Apparel,4,18455
+241,Customer,P1,M,36-45,18,0,Maharashtra,Central,Healthcare,Food,3,12766
+101,Customer,P1,F,26-35,24,0,Karnataka,Central,Healthcare,Clothing & Apparel,3,17802
+115,Customer,P4,M,18-25,36,1,Maharashtra,Western,IT Sector,Food,4,23063
+138,Customer,P4,M,26-35,34,0,Maharashtra,Central,Healthcare,Food,2,2726
+313,Customer,P2,M,36-45,25,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,19029
+316,Customer,P3,F,26-35,40,0,Delhi,Central,IT Sector,Food,3,12817
+101,Customer,P2,F,26-35,36,1,Karnataka,Southern,IT Sector,Food,3,2437
+215,Customer,P4,F,36-45,21,1,Maharashtra,Western,IT Sector,Clothing & Apparel,3,5683
+31,Customer,P4,F,36-45,45,0,Maharashtra,Southern,IT Sector,Food,2,17108
+356,Customer,P3,F,18-25,21,1,Delhi,Western,Healthcare,Food,4,21518
+385,Customer,P2,M,36-45,27,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,1,4461
+145,Customer,P1,F,26-35,45,0,Karnataka,Southern,IT Sector,Food,4,6891
+216,Customer,P3,F,18-25,33,0,Maharashtra,Southern,Healthcare,Food,1,8904
+215,Customer,P3,M,36-45,24,1,Delhi,Central,Healthcare,Food,3,7935
+309,Customer,P2,F,18-25,33,0,Maharashtra,Western,Healthcare,Food,3,739
+28,Customer,P4,M,26-35,26,0,Delhi,Western,IT Sector,Clothing & Apparel,1,13992
+212,Customer,P2,F,26-35,22,0,Karnataka,Southern,Healthcare,Clothing & Apparel,2,3050
+337,Customer,P1,M,18-25,21,0,Delhi,Central,IT Sector,Food,1,4668
+245,Customer,P2,M,26-35,38,1,Karnataka,Western,Healthcare,Clothing & Apparel,2,17320
+222,Customer,P3,M,36-45,19,1,Delhi,Southern,IT Sector,Food,4,5356
+14,Customer,P1,M,18-25,37,0,Delhi,Central,IT Sector,Food,2,8504
+369,Customer,P1,M,18-25,24,1,Delhi,Central,Healthcare,Clothing & Apparel,3,12842
+75,Customer,P1,F,36-45,39,1,Karnataka,Southern,IT Sector,Food,3,23181
+140,Customer,P4,M,18-25,25,0,Delhi,Western,Healthcare,Food,4,5592
+270,Customer,P4,F,18-25,24,0,Delhi,Western,IT Sector,Food,2,13117
+185,Customer,P2,M,26-35,40,0,Delhi,Central,IT Sector,Clothing & Apparel,4,3785
+228,Customer,P4,M,26-35,19,1,Delhi,Southern,Healthcare,Food,4,19874
+236,Customer,P4,F,36-45,33,1,Delhi,Western,IT Sector,Clothing & Apparel,4,23853
+64,Customer,P2,F,26-35,29,1,Maharashtra,Western,IT Sector,Food,2,23824
+6,Customer,P4,M,36-45,22,0,Karnataka,Western,IT Sector,Food,2,7173
+380,Customer,P3,F,18-25,21,0,Maharashtra,Western,IT Sector,Clothing & Apparel,3,23493
+324,Customer,P4,M,36-45,41,1,Delhi,Southern,Healthcare,Clothing & Apparel,1,20573
+62,Customer,P4,F,36-45,25,1,Maharashtra,Central,IT Sector,Clothing & Apparel,1,11834
+268,Customer,P2,M,26-35,38,1,Karnataka,Western,IT Sector,Food,2,7781
+204,Customer,P2,F,26-35,18,1,Delhi,Central,IT Sector,Clothing & Apparel,1,13953
+295,Customer,P3,M,26-35,34,1,Delhi,Southern,Healthcare,Clothing & Apparel,3,16565
+58,Customer,P3,F,26-35,29,0,Karnataka,Southern,IT Sector,Clothing & Apparel,1,3462
+280,Customer,P3,M,18-25,23,1,Karnataka,Central,IT Sector,Clothing & Apparel,3,16170
+287,Customer,P4,M,18-25,28,0,Delhi,Western,Healthcare,Food,2,15643
+399,Customer,P3,M,26-35,19,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,13088
+111,Customer,P1,M,26-35,27,1,Delhi,Southern,Healthcare,Clothing & Apparel,2,8695
+172,Customer,P2,M,36-45,28,0,Delhi,Southern,IT Sector,Clothing & Apparel,2,15003
+54,Customer,P1,M,26-35,28,1,Delhi,Western,IT Sector,Clothing & Apparel,3,18763
+7,Customer,P4,M,36-45,24,0,Maharashtra,Southern,IT Sector,Food,2,7989
+19,Customer,P4,M,26-35,19,0,Maharashtra,Central,IT Sector,Food,1,13762
+180,Customer,P3,M,36-45,39,1,Karnataka,Western,Healthcare,Clothing & Apparel,3,18744
+70,Customer,P3,M,18-25,30,1,Karnataka,Central,Healthcare,Clothing & Apparel,3,13368
+297,Customer,P1,M,26-35,40,0,Karnataka,Central,Healthcare,Food,2,21393
+77,Customer,P1,F,26-35,36,1,Maharashtra,Central,IT Sector,Clothing & Apparel,1,18754
+250,Customer,P3,F,26-35,43,0,Delhi,Western,IT Sector,Food,2,7768
+215,Customer,P4,M,26-35,27,1,Delhi,Central,Healthcare,Clothing & Apparel,2,20119
+132,Customer,P3,M,18-25,19,1,Maharashtra,Central,IT Sector,Food,4,15004
+180,Customer,P4,M,36-45,33,1,Karnataka,Western,Healthcare,Clothing & Apparel,4,15206
+399,Customer,P2,F,26-35,19,0,Delhi,Western,Healthcare,Clothing & Apparel,4,10940
+382,Customer,P2,F,26-35,40,1,Karnataka,Central,IT Sector,Food,2,2533
+111,Customer,P3,F,18-25,43,0,Karnataka,Southern,IT Sector,Food,1,4685
+381,Customer,P2,M,36-45,32,1,Delhi,Western,Healthcare,Food,3,11956
+87,Customer,P1,F,36-45,42,1,Delhi,Central,Healthcare,Food,2,8300
+318,Customer,P1,F,26-35,43,1,Delhi,Western,IT Sector,Food,1,21268
+138,Customer,P4,M,36-45,37,1,Delhi,Central,Healthcare,Clothing & Apparel,3,15706
+268,Customer,P2,M,26-35,39,0,Delhi,Southern,IT Sector,Food,3,17743
+260,Customer,P2,M,36-45,44,1,Karnataka,Western,IT Sector,Clothing & Apparel,1,12131
+338,Customer,P1,M,36-45,33,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,14320
+153,Customer,P4,M,26-35,20,1,Maharashtra,Southern,Healthcare,Food,4,11746
+375,Customer,P3,M,26-35,20,0,Karnataka,Central,Healthcare,Food,3,1690
+351,Customer,P3,M,18-25,29,0,Maharashtra,Central,Healthcare,Food,1,14303
+10,Customer,P3,M,36-45,31,0,Delhi,Central,IT Sector,Food,4,23382
+40,Customer,P1,M,26-35,44,0,Delhi,Southern,IT Sector,Food,2,18269
+48,Customer,P3,M,26-35,18,0,Karnataka,Western,IT Sector,Food,4,840
+258,Customer,P3,F,26-35,28,0,Maharashtra,Western,Healthcare,Clothing & Apparel,2,22089
+144,Customer,P1,M,36-45,44,0,Maharashtra,Western,IT Sector,Clothing & Apparel,4,3513
+62,Customer,P3,M,36-45,29,0,Maharashtra,Central,Healthcare,Clothing & Apparel,1,14052
+38,Customer,P3,M,26-35,19,0,Maharashtra,Southern,Healthcare,Food,2,1824
+366,Customer,P4,F,26-35,34,0,Maharashtra,Central,IT Sector,Clothing & Apparel,2,22814
+240,Customer,P4,M,36-45,23,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,14966
+14,Customer,P2,M,26-35,24,1,Karnataka,Central,Healthcare,Clothing & Apparel,2,11904
+104,Customer,P1,M,36-45,23,0,Delhi,Southern,IT Sector,Food,1,11683
+263,Customer,P4,M,26-35,32,1,Karnataka,Western,Healthcare,Food,3,8495
+106,Customer,P3,F,26-35,42,0,Delhi,Western,IT Sector,Food,4,22447
+305,Customer,P4,M,36-45,37,1,Maharashtra,Western,Healthcare,Clothing & Apparel,2,19001
+116,Customer,P4,M,18-25,43,1,Karnataka,Western,IT Sector,Food,1,15044
+253,Customer,P3,M,26-35,44,1,Delhi,Western,IT Sector,Food,4,10805
+39,Customer,P1,F,36-45,38,1,Karnataka,Western,IT Sector,Food,4,13614
+324,Customer,P2,M,18-25,23,0,Karnataka,Western,IT Sector,Food,2,14985
+296,Customer,P4,F,18-25,41,1,Delhi,Southern,Healthcare,Food,4,739
+216,Customer,P1,M,26-35,18,0,Maharashtra,Central,IT Sector,Food,3,1775
+260,Customer,P4,F,36-45,25,1,Delhi,Central,Healthcare,Food,2,22899
+26,Customer,P1,M,36-45,43,0,Delhi,Central,Healthcare,Clothing & Apparel,3,13157
+242,Customer,P3,M,18-25,43,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,4,10988
+183,Customer,P3,M,36-45,24,1,Karnataka,Western,Healthcare,Food,1,22659
+14,Customer,P4,F,26-35,20,1,Karnataka,Central,Healthcare,Food,2,6527
+12,Customer,P2,F,18-25,43,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,3319
+172,Customer,P2,M,26-35,26,0,Maharashtra,Central,IT Sector,Clothing & Apparel,4,12099
+288,Customer,P1,F,26-35,26,1,Delhi,Western,Healthcare,Food,4,22296
+274,Customer,P3,M,18-25,42,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,22714
+70,Customer,P2,M,26-35,39,0,Maharashtra,Southern,IT Sector,Clothing & Apparel,4,8224
+63,Customer,P4,M,18-25,37,0,Delhi,Western,Healthcare,Clothing & Apparel,1,18188
+100,Customer,P2,F,36-45,30,0,Maharashtra,Western,IT Sector,Food,4,22535
+154,Customer,P1,M,36-45,44,0,Delhi,Southern,Healthcare,Food,2,2672
+55,Customer,P2,M,26-35,43,1,Maharashtra,Southern,Healthcare,Food,3,19918
+8,Customer,P4,F,36-45,41,1,Karnataka,Western,IT Sector,Clothing & Apparel,1,13361
+145,Customer,P1,F,26-35,44,1,Delhi,Western,Healthcare,Clothing & Apparel,1,932
+33,Customer,P1,M,26-35,23,0,Maharashtra,Central,IT Sector,Food,3,10318
+80,Customer,P1,M,18-25,33,0,Maharashtra,Western,IT Sector,Food,2,4891
+87,Customer,P4,M,26-35,29,1,Delhi,Western,IT Sector,Food,4,3953
+153,Customer,P3,F,36-45,40,1,Maharashtra,Western,Healthcare,Food,1,20763
+166,Customer,P3,F,36-45,45,1,Karnataka,Central,IT Sector,Food,4,16084
+21,Customer,P2,F,36-45,39,1,Delhi,Southern,Healthcare,Food,1,9394
+185,Customer,P4,F,36-45,37,0,Delhi,Central,Healthcare,Food,3,4030
+363,Customer,P1,F,36-45,41,1,Maharashtra,Central,IT Sector,Food,3,22370
+353,Customer,P2,F,18-25,40,0,Karnataka,Central,IT Sector,Clothing & Apparel,2,16937
+56,Customer,P1,F,26-35,32,0,Maharashtra,Southern,IT Sector,Clothing & Apparel,4,9054
+127,Customer,P2,M,18-25,20,1,Karnataka,Southern,Healthcare,Food,3,14659
+262,Customer,P2,F,36-45,28,0,Delhi,Western,Healthcare,Clothing & Apparel,2,22118
+9,Customer,P4,F,36-45,44,0,Karnataka,Southern,Healthcare,Food,2,5735
+229,Customer,P3,M,18-25,24,0,Delhi,Western,Healthcare,Clothing & Apparel,1,5516
+330,Customer,P1,M,26-35,33,1,Delhi,Central,IT Sector,Food,2,1789
+315,Customer,P1,M,36-45,38,0,Delhi,Central,Healthcare,Food,2,21761
+25,Customer,P1,F,26-35,22,1,Maharashtra,Central,Healthcare,Food,4,14771
+110,Customer,P3,F,26-35,43,1,Maharashtra,Central,Healthcare,Clothing & Apparel,1,9850
+38,Customer,P4,F,18-25,34,1,Karnataka,Southern,Healthcare,Food,2,14553
+201,Customer,P1,F,36-45,35,1,Maharashtra,Southern,Healthcare,Food,4,3250
+385,Customer,P4,M,18-25,43,0,Maharashtra,Western,Healthcare,Food,4,7795
+319,Customer,P4,M,18-25,34,0,Karnataka,Western,IT Sector,Clothing & Apparel,1,6153
+301,Customer,P1,F,18-25,33,1,Delhi,Central,IT Sector,Food,3,6332
+301,Customer,P1,M,18-25,18,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,1,2666
+135,Customer,P4,F,18-25,45,0,Delhi,Central,IT Sector,Food,4,17961
+391,Customer,P4,F,18-25,18,1,Delhi,Western,Healthcare,Food,4,20027
+53,Customer,P2,F,26-35,43,1,Karnataka,Central,Healthcare,Food,3,13505
+55,Customer,P1,M,18-25,39,1,Maharashtra,Western,IT Sector,Food,1,6111
+155,Customer,P4,F,26-35,31,1,Maharashtra,Central,IT Sector,Food,2,10923
+184,Customer,P3,F,36-45,20,0,Maharashtra,Western,IT Sector,Food,2,7206
+136,Customer,P4,F,36-45,45,0,Delhi,Central,IT Sector,Food,3,10937
+188,Customer,P1,F,26-35,30,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,4,9590
+349,Customer,P1,F,26-35,39,0,Maharashtra,Central,Healthcare,Clothing & Apparel,3,22190
+186,Customer,P3,F,36-45,27,1,Karnataka,Central,Healthcare,Clothing & Apparel,1,19569
+168,Customer,P1,F,26-35,25,0,Karnataka,Western,IT Sector,Clothing & Apparel,4,545
+255,Customer,P2,F,36-45,32,0,Delhi,Central,IT Sector,Food,3,21040
+33,Customer,P2,F,36-45,20,0,Karnataka,Southern,Healthcare,Food,2,21337
+357,Customer,P4,F,18-25,22,1,Maharashtra,Central,Healthcare,Food,2,9073
+370,Customer,P4,F,18-25,18,0,Delhi,Western,Healthcare,Food,3,10581
+9,Customer,P2,M,36-45,39,1,Delhi,Southern,Healthcare,Clothing & Apparel,1,19214
+249,Customer,P4,F,26-35,32,0,Delhi,Western,IT Sector,Clothing & Apparel,4,974
+398,Customer,P4,F,26-35,30,1,Karnataka,Western,IT Sector,Food,1,18047
+47,Customer,P2,F,36-45,39,1,Delhi,Southern,Healthcare,Clothing & Apparel,3,16914
+61,Customer,P4,F,18-25,29,1,Delhi,Western,Healthcare,Clothing & Apparel,3,21256
+46,Customer,P4,F,18-25,21,1,Delhi,Southern,IT Sector,Clothing & Apparel,3,4013
+367,Customer,P3,M,18-25,36,1,Karnataka,Southern,Healthcare,Clothing & Apparel,4,4842
+186,Customer,P2,F,36-45,23,1,Maharashtra,Central,Healthcare,Food,1,11598
+382,Customer,P1,M,26-35,32,1,Karnataka,Western,IT Sector,Food,4,4064
+37,Customer,P2,M,18-25,45,1,Karnataka,Central,IT Sector,Clothing & Apparel,4,10361
+275,Customer,P4,M,18-25,30,1,Delhi,Western,Healthcare,Clothing & Apparel,1,11686
+253,Customer,P1,M,36-45,40,1,Delhi,Southern,Healthcare,Clothing & Apparel,3,22370
+215,Customer,P2,M,26-35,38,0,Karnataka,Western,Healthcare,Clothing & Apparel,4,22340
+246,Customer,P4,F,18-25,27,0,Karnataka,Central,IT Sector,Food,3,16531
+51,Customer,P3,F,26-35,24,0,Karnataka,Western,Healthcare,Clothing & Apparel,2,4910
+13,Customer,P4,F,26-35,44,0,Karnataka,Southern,IT Sector,Food,3,21377
+247,Customer,P1,F,26-35,34,0,Karnataka,Southern,IT Sector,Food,3,10941
+323,Customer,P2,F,26-35,31,0,Maharashtra,Central,IT Sector,Clothing & Apparel,4,21033
+359,Customer,P4,F,36-45,33,1,Maharashtra,Southern,IT Sector,Food,2,4793
+314,Customer,P2,F,26-35,25,0,Karnataka,Southern,IT Sector,Food,1,16330
+184,Customer,P4,M,18-25,36,1,Karnataka,Central,Healthcare,Food,2,4843
+366,Customer,P4,F,26-35,27,1,Karnataka,Western,IT Sector,Clothing & Apparel,2,21696
+14,Customer,P2,F,36-45,37,0,Delhi,Western,Healthcare,Clothing & Apparel,2,3127
+268,Customer,P2,M,18-25,25,1,Delhi,Central,IT Sector,Clothing & Apparel,3,4941
+205,Customer,P2,M,18-25,30,1,Karnataka,Western,Healthcare,Clothing & Apparel,1,3296
+277,Customer,P1,M,36-45,37,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,4,18867
+347,Customer,P1,M,18-25,21,1,Maharashtra,Western,Healthcare,Clothing & Apparel,2,792
+66,Customer,P2,M,26-35,28,1,Karnataka,Central,Healthcare,Food,3,15634
+311,Customer,P2,F,18-25,19,0,Karnataka,Central,IT Sector,Food,3,10589
+10,Customer,P3,M,36-45,34,0,Delhi,Central,Healthcare,Clothing & Apparel,1,22606
+184,Customer,P1,F,18-25,34,0,Maharashtra,Western,Healthcare,Clothing & Apparel,3,7051
+27,Customer,P4,M,18-25,35,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,15940
+98,Customer,P1,M,26-35,33,1,Karnataka,Western,Healthcare,Food,4,7948
+385,Customer,P1,M,26-35,32,1,Maharashtra,Central,IT Sector,Clothing & Apparel,3,16766
+163,Customer,P4,F,36-45,35,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,2,13171
+258,Customer,P4,M,36-45,30,0,Maharashtra,Central,IT Sector,Food,1,12768
+381,Customer,P2,F,26-35,40,1,Karnataka,Central,Healthcare,Food,4,8491
+378,Customer,P3,F,26-35,27,1,Karnataka,Central,Healthcare,Clothing & Apparel,2,15818
+36,Customer,P1,M,36-45,24,0,Karnataka,Southern,IT Sector,Food,4,4833
+140,Customer,P1,F,26-35,24,0,Maharashtra,Western,Healthcare,Food,4,13699
+397,Customer,P1,F,18-25,18,1,Maharashtra,Central,Healthcare,Food,1,11258
+302,Customer,P4,F,26-35,20,0,Karnataka,Central,IT Sector,Food,2,4464
+168,Customer,P4,F,26-35,34,0,Maharashtra,Southern,IT Sector,Clothing & Apparel,4,22731
+27,Customer,P4,M,36-45,37,0,Maharashtra,Western,IT Sector,Food,3,3247
+259,Customer,P4,F,18-25,23,1,Delhi,Central,Healthcare,Clothing & Apparel,2,19391
+67,Customer,P4,M,18-25,18,0,Maharashtra,Southern,Healthcare,Food,2,13118
+362,Customer,P3,F,36-45,23,1,Delhi,Central,Healthcare,Food,2,22938
+111,Customer,P1,F,36-45,38,1,Karnataka,Southern,IT Sector,Food,3,13620
+179,Customer,P3,F,18-25,19,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,6730
+220,Customer,P2,M,26-35,39,0,Maharashtra,Central,IT Sector,Clothing & Apparel,2,19778
+196,Customer,P4,M,18-25,40,1,Maharashtra,Western,Healthcare,Clothing & Apparel,3,18724
+223,Customer,P3,M,36-45,40,0,Maharashtra,Western,IT Sector,Food,2,18990
+322,Customer,P2,M,36-45,21,1,Delhi,Central,Healthcare,Clothing & Apparel,4,11558
+200,Customer,P4,F,26-35,35,1,Karnataka,Southern,Healthcare,Clothing & Apparel,1,18823
+135,Customer,P3,F,36-45,24,1,Delhi,Southern,Healthcare,Food,2,11634
+170,Customer,P3,M,36-45,44,0,Delhi,Southern,Healthcare,Clothing & Apparel,2,15709
+318,Customer,P2,F,36-45,25,0,Karnataka,Central,Healthcare,Food,3,17053
+230,Customer,P1,M,18-25,28,1,Maharashtra,Western,IT Sector,Food,3,8487
+186,Customer,P1,M,26-35,39,0,Karnataka,Central,Healthcare,Food,2,6152
+386,Customer,P4,F,26-35,30,0,Delhi,Southern,IT Sector,Clothing & Apparel,3,262
+102,Customer,P1,F,26-35,39,1,Maharashtra,Southern,IT Sector,Food,1,14876
+183,Customer,P4,F,36-45,26,1,Maharashtra,Western,IT Sector,Clothing & Apparel,2,21371
+383,Customer,P1,M,26-35,38,0,Karnataka,Central,IT Sector,Food,4,21558
+335,Customer,P2,F,36-45,18,1,Delhi,Southern,IT Sector,Food,3,17279
+230,Customer,P2,M,26-35,40,1,Karnataka,Western,Healthcare,Food,4,13813
+23,Customer,P1,F,26-35,30,1,Delhi,Western,Healthcare,Food,2,22340
+223,Customer,P4,M,26-35,24,1,Delhi,Central,Healthcare,Food,3,2551
+154,Customer,P4,F,18-25,31,0,Maharashtra,Western,Healthcare,Food,3,17102
+387,Customer,P3,M,18-25,30,0,Maharashtra,Western,IT Sector,Clothing & Apparel,3,2748
+224,Customer,P3,F,36-45,30,0,Delhi,Southern,IT Sector,Food,3,444
+230,Customer,P3,F,18-25,29,0,Delhi,Central,IT Sector,Clothing & Apparel,4,11198
+248,Customer,P4,F,26-35,19,1,Karnataka,Central,IT Sector,Food,3,2994
+163,Customer,P4,F,26-35,21,0,Delhi,Western,IT Sector,Food,2,10972
+100,Customer,P1,M,18-25,22,0,Maharashtra,Western,Healthcare,Clothing & Apparel,4,4473
+205,Customer,P2,F,26-35,19,0,Karnataka,Southern,Healthcare,Food,4,7790
+160,Customer,P2,M,18-25,25,1,Maharashtra,Western,IT Sector,Clothing & Apparel,1,8389
+332,Customer,P3,M,18-25,44,1,Maharashtra,Western,Healthcare,Clothing & Apparel,3,18395
+378,Customer,P2,M,26-35,29,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,12065
+187,Customer,P3,M,36-45,21,0,Delhi,Central,Healthcare,Clothing & Apparel,1,16443
+259,Customer,P1,M,18-25,23,1,Delhi,Western,Healthcare,Clothing & Apparel,4,5783
+78,Customer,P3,F,18-25,37,1,Karnataka,Western,Healthcare,Food,4,17163
+234,Customer,P3,M,36-45,28,1,Karnataka,Central,IT Sector,Clothing & Apparel,4,23922
+62,Customer,P3,F,36-45,29,0,Delhi,Southern,Healthcare,Clothing & Apparel,2,18344
+27,Customer,P2,M,36-45,26,0,Delhi,Southern,IT Sector,Food,3,881
+82,Customer,P1,F,18-25,40,0,Maharashtra,Southern,Healthcare,Food,3,2564
+21,Customer,P1,M,36-45,21,1,Delhi,Western,IT Sector,Food,1,10503
+345,Customer,P2,M,18-25,21,0,Maharashtra,Western,Healthcare,Food,2,23669
+85,Customer,P1,F,36-45,42,1,Karnataka,Southern,IT Sector,Food,4,9572
+365,Customer,P1,F,36-45,22,0,Delhi,Central,IT Sector,Clothing & Apparel,2,19876
+55,Customer,P4,F,18-25,35,0,Delhi,Central,Healthcare,Food,3,18158
+268,Customer,P4,F,36-45,32,1,Karnataka,Central,Healthcare,Clothing & Apparel,3,13214
+393,Customer,P3,F,18-25,45,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,1,10918
+45,Customer,P1,M,36-45,37,0,Delhi,Central,Healthcare,Food,4,9142
+2,Customer,P1,F,36-45,34,0,Maharashtra,Western,Healthcare,Food,1,2566
+114,Customer,P4,M,36-45,35,1,Delhi,Southern,Healthcare,Clothing & Apparel,1,22435
+146,Customer,P3,F,36-45,35,0,Delhi,Western,IT Sector,Clothing & Apparel,2,8332
+195,Customer,P1,M,26-35,35,1,Delhi,Central,IT Sector,Food,2,7976
+24,Customer,P1,M,36-45,28,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,2,16402
+28,Customer,P3,F,18-25,37,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,14623
+256,Customer,P3,M,18-25,40,0,Karnataka,Central,IT Sector,Clothing & Apparel,2,20715
+36,Customer,P3,F,26-35,44,1,Karnataka,Southern,Healthcare,Clothing & Apparel,3,4828
+19,Customer,P3,M,18-25,30,0,Maharashtra,Southern,Healthcare,Food,3,21449
+153,Customer,P1,M,26-35,30,1,Delhi,Southern,Healthcare,Clothing & Apparel,4,2328
+28,Customer,P1,F,26-35,41,0,Maharashtra,Central,IT Sector,Clothing & Apparel,4,6488
+59,Customer,P1,F,36-45,20,0,Delhi,Southern,IT Sector,Clothing & Apparel,1,3519
+32,Customer,P3,F,18-25,31,1,Karnataka,Central,Healthcare,Clothing & Apparel,2,21386
+194,Customer,P3,M,26-35,22,0,Karnataka,Central,Healthcare,Food,3,14560
+109,Customer,P3,F,18-25,38,0,Maharashtra,Southern,IT Sector,Food,1,22170
+332,Customer,P3,F,18-25,19,0,Karnataka,Central,Healthcare,Clothing & Apparel,2,21051
+230,Customer,P4,F,26-35,36,0,Delhi,Western,IT Sector,Clothing & Apparel,3,11141
+133,Customer,P2,F,36-45,44,0,Delhi,Central,Healthcare,Food,4,1693
+322,Customer,P3,M,18-25,29,0,Maharashtra,Central,IT Sector,Food,1,10389
+80,Customer,P1,M,26-35,19,1,Karnataka,Western,Healthcare,Clothing & Apparel,2,4190
+107,Customer,P4,F,36-45,20,0,Karnataka,Western,IT Sector,Food,2,9306
+56,Customer,P4,F,26-35,36,0,Maharashtra,Western,Healthcare,Food,4,12517
+113,Customer,P4,M,18-25,24,0,Karnataka,Southern,Healthcare,Clothing & Apparel,3,16073
+164,Customer,P4,F,36-45,41,0,Maharashtra,Southern,IT Sector,Food,1,3417
+329,Customer,P4,F,26-35,30,0,Karnataka,Central,IT Sector,Food,3,23520
+145,Customer,P3,F,26-35,42,0,Delhi,Central,IT Sector,Food,1,22521
+298,Customer,P2,F,36-45,31,0,Maharashtra,Western,Healthcare,Clothing & Apparel,4,17010
+338,Customer,P3,F,36-45,23,1,Delhi,Western,IT Sector,Clothing & Apparel,2,23435
+51,Customer,P1,F,36-45,24,0,Karnataka,Central,IT Sector,Food,4,12387
+291,Customer,P4,M,36-45,33,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,1,20392
+322,Customer,P1,M,26-35,25,1,Maharashtra,Southern,IT Sector,Food,2,7225
+141,Customer,P4,F,36-45,41,0,Karnataka,Central,IT Sector,Food,3,10797
+332,Customer,P2,M,36-45,27,1,Delhi,Southern,IT Sector,Food,3,22604
+322,Customer,P3,M,18-25,24,0,Maharashtra,Western,IT Sector,Clothing & Apparel,3,8275
+71,Customer,P1,M,18-25,33,1,Maharashtra,Central,Healthcare,Food,4,14823
+65,Customer,P1,F,26-35,25,1,Delhi,Western,IT Sector,Clothing & Apparel,3,19923
+251,Customer,P1,M,18-25,20,1,Karnataka,Southern,Healthcare,Clothing & Apparel,4,20524
+168,Customer,P1,F,36-45,24,0,Maharashtra,Central,Healthcare,Food,1,741
+79,Customer,P3,F,18-25,29,1,Delhi,Central,IT Sector,Clothing & Apparel,4,13313
+390,Customer,P1,F,26-35,32,0,Karnataka,Western,Healthcare,Clothing & Apparel,4,6020
+98,Customer,P2,M,36-45,37,0,Karnataka,Southern,Healthcare,Food,3,6618
+69,Customer,P1,M,26-35,41,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,8681
+198,Customer,P2,M,26-35,41,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,19239
+146,Customer,P4,M,18-25,40,1,Delhi,Central,Healthcare,Clothing & Apparel,4,6127
+209,Customer,P3,F,36-45,32,1,Delhi,Western,IT Sector,Clothing & Apparel,1,23379
+129,Customer,P4,F,36-45,23,0,Karnataka,Western,Healthcare,Food,3,6888
+192,Customer,P4,F,36-45,44,0,Karnataka,Western,Healthcare,Food,3,8814
+186,Customer,P1,F,36-45,31,1,Maharashtra,Western,Healthcare,Clothing & Apparel,3,16375
+216,Customer,P4,F,26-35,38,0,Delhi,Western,IT Sector,Food,3,18841
+363,Customer,P1,M,36-45,30,0,Karnataka,Western,IT Sector,Food,1,1362
+86,Customer,P2,M,36-45,40,0,Maharashtra,Southern,IT Sector,Food,1,9236
+167,Customer,P1,M,26-35,39,0,Karnataka,Western,IT Sector,Food,4,18654
+311,Customer,P3,M,26-35,21,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,4,19252
+363,Customer,P3,M,26-35,28,0,Karnataka,Western,IT Sector,Food,4,3554
+111,Customer,P4,M,18-25,32,1,Delhi,Southern,Healthcare,Food,2,4931
+379,Customer,P3,F,36-45,34,1,Delhi,Central,Healthcare,Food,1,15674
+365,Customer,P1,M,18-25,18,0,Maharashtra,Western,IT Sector,Food,2,17422
+112,Customer,P4,M,26-35,38,0,Maharashtra,Western,Healthcare,Clothing & Apparel,4,2126
+206,Customer,P1,M,26-35,36,0,Maharashtra,Central,Healthcare,Clothing & Apparel,3,22089
+285,Customer,P4,M,36-45,31,1,Karnataka,Southern,IT Sector,Clothing & Apparel,3,22863
+122,Customer,P3,F,26-35,27,0,Delhi,Southern,Healthcare,Clothing & Apparel,3,8021
+89,Customer,P2,M,26-35,21,0,Delhi,Southern,Healthcare,Food,4,3580
+70,Customer,P2,M,26-35,42,0,Karnataka,Western,Healthcare,Clothing & Apparel,2,1085
+187,Customer,P2,M,26-35,19,1,Karnataka,Southern,Healthcare,Food,4,7662
+194,Customer,P1,F,26-35,21,0,Delhi,Southern,IT Sector,Clothing & Apparel,3,22569
+289,Customer,P4,F,18-25,38,0,Delhi,Western,IT Sector,Clothing & Apparel,3,3017
+151,Customer,P2,M,18-25,20,1,Delhi,Southern,Healthcare,Clothing & Apparel,2,13566
+197,Customer,P4,F,26-35,27,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,1,11891
+249,Customer,P1,F,36-45,29,1,Karnataka,Southern,IT Sector,Food,3,5920
+297,Customer,P3,M,26-35,29,1,Maharashtra,Western,Healthcare,Food,2,1615
+199,Customer,P2,F,36-45,22,1,Maharashtra,Western,IT Sector,Clothing & Apparel,1,1194
+74,Customer,P4,F,26-35,38,1,Delhi,Western,Healthcare,Food,1,3143
+15,Customer,P1,M,26-35,33,1,Maharashtra,Central,IT Sector,Food,1,8402
+201,Customer,P4,F,18-25,37,0,Delhi,Central,Healthcare,Clothing & Apparel,3,21849
+333,Customer,P1,M,36-45,30,0,Karnataka,Western,IT Sector,Clothing & Apparel,1,13720
+229,Customer,P1,M,36-45,41,0,Delhi,Western,Healthcare,Food,3,9375
+21,Customer,P1,M,18-25,18,1,Maharashtra,Western,IT Sector,Food,3,12461
+42,Customer,P2,F,36-45,40,1,Delhi,Western,Healthcare,Food,4,15579
+331,Customer,P2,F,36-45,24,0,Karnataka,Western,Healthcare,Food,3,7700
+124,Customer,P2,F,18-25,34,1,Karnataka,Southern,Healthcare,Clothing & Apparel,4,1266
+325,Customer,P1,F,26-35,22,1,Maharashtra,Central,IT Sector,Food,2,14840
+67,Customer,P3,F,18-25,28,1,Karnataka,Southern,IT Sector,Food,2,16875
+369,Customer,P2,F,26-35,22,0,Maharashtra,Southern,Healthcare,Food,2,18567
+70,Customer,P2,M,18-25,27,0,Karnataka,Southern,Healthcare,Clothing & Apparel,1,17794
+266,Customer,P3,F,26-35,45,0,Delhi,Western,Healthcare,Food,4,9829
+179,Customer,P1,F,36-45,35,0,Karnataka,Western,IT Sector,Clothing & Apparel,1,8354
+65,Customer,P2,F,18-25,34,1,Delhi,Western,IT Sector,Clothing & Apparel,3,17463
+134,Customer,P4,F,18-25,23,1,Karnataka,Central,IT Sector,Clothing & Apparel,2,7717
+177,Customer,P4,F,26-35,39,0,Karnataka,Central,Healthcare,Clothing & Apparel,2,22550
+91,Customer,P1,F,18-25,20,1,Karnataka,Western,IT Sector,Food,3,19082
+176,Customer,P4,M,18-25,28,0,Maharashtra,Western,Healthcare,Food,2,2546
+49,Customer,P4,M,18-25,22,1,Maharashtra,Southern,Healthcare,Food,3,7149
+253,Customer,P2,F,26-35,23,0,Delhi,Central,IT Sector,Clothing & Apparel,4,5217
+381,Customer,P4,F,26-35,35,1,Karnataka,Southern,IT Sector,Clothing & Apparel,4,11040
+153,Customer,P1,F,26-35,27,0,Delhi,Western,IT Sector,Food,2,15359
+181,Customer,P4,F,26-35,35,1,Delhi,Southern,Healthcare,Food,2,19564
+270,Customer,P4,F,36-45,37,1,Karnataka,Western,Healthcare,Food,3,17467
+373,Customer,P3,F,36-45,23,0,Maharashtra,Central,Healthcare,Clothing & Apparel,2,12811
+82,Customer,P1,M,18-25,29,0,Karnataka,Western,Healthcare,Clothing & Apparel,3,21066
+63,Customer,P2,F,36-45,28,0,Delhi,Western,IT Sector,Clothing & Apparel,3,8025
+141,Customer,P2,M,18-25,18,1,Karnataka,Western,Healthcare,Food,1,7738
+382,Customer,P3,M,26-35,18,1,Maharashtra,Central,Healthcare,Food,4,12193
+217,Customer,P3,M,26-35,33,1,Delhi,Southern,IT Sector,Food,3,19728
+27,Customer,P4,F,26-35,38,0,Karnataka,Central,IT Sector,Food,3,20571
+171,Customer,P4,F,18-25,32,0,Delhi,Southern,IT Sector,Food,1,23589
+389,Customer,P4,M,26-35,25,1,Karnataka,Western,Healthcare,Food,1,22715
+49,Customer,P2,F,26-35,37,0,Karnataka,Southern,Healthcare,Clothing & Apparel,4,3550
+93,Customer,P4,M,18-25,34,1,Delhi,Southern,IT Sector,Food,3,14879
+386,Customer,P2,M,18-25,18,1,Karnataka,Western,Healthcare,Clothing & Apparel,2,22581
+21,Customer,P3,M,18-25,42,0,Karnataka,Western,IT Sector,Food,4,2814
+276,Customer,P3,M,36-45,42,1,Karnataka,Western,Healthcare,Clothing & Apparel,4,21009
+213,Customer,P2,F,26-35,21,0,Delhi,Central,Healthcare,Food,4,935
+333,Customer,P3,M,18-25,30,0,Delhi,Western,IT Sector,Clothing & Apparel,1,7455
+366,Customer,P1,F,36-45,40,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,2425
+143,Customer,P1,F,26-35,28,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,14827
+120,Customer,P1,M,26-35,31,0,Delhi,Western,IT Sector,Food,3,18660
+378,Customer,P3,F,36-45,26,0,Karnataka,Southern,Healthcare,Food,2,14854
+242,Customer,P4,F,18-25,40,0,Karnataka,Southern,Healthcare,Clothing & Apparel,3,8325
+325,Customer,P3,F,36-45,41,1,Karnataka,Central,Healthcare,Food,2,3128
+12,Customer,P3,F,18-25,34,1,Maharashtra,Southern,IT Sector,Food,2,9971
+391,Customer,P3,M,18-25,25,1,Maharashtra,Central,Healthcare,Food,1,9102
+173,Customer,P4,F,18-25,29,1,Maharashtra,Western,Healthcare,Clothing & Apparel,2,16868
+79,Customer,P1,F,26-35,26,0,Maharashtra,Southern,IT Sector,Clothing & Apparel,1,8274
+260,Customer,P3,M,18-25,18,0,Delhi,Southern,Healthcare,Clothing & Apparel,2,1641
+191,Customer,P1,M,36-45,42,1,Delhi,Central,Healthcare,Food,4,18770
+294,Customer,P3,M,36-45,31,1,Maharashtra,Western,Healthcare,Food,3,7662
+154,Customer,P4,F,18-25,31,0,Karnataka,Central,IT Sector,Food,1,23116
+117,Customer,P4,F,36-45,41,1,Maharashtra,Western,IT Sector,Clothing & Apparel,2,1881
+245,Customer,P4,F,36-45,19,1,Delhi,Southern,IT Sector,Food,1,1396
+367,Customer,P4,F,18-25,40,1,Maharashtra,Central,Healthcare,Clothing & Apparel,3,4455
+100,Customer,P4,F,36-45,21,0,Karnataka,Southern,IT Sector,Clothing & Apparel,3,19975
+253,Customer,P4,F,18-25,24,0,Karnataka,Central,IT Sector,Clothing & Apparel,4,15148
+41,Customer,P4,F,36-45,39,1,Karnataka,Southern,Healthcare,Clothing & Apparel,1,14461
+65,Customer,P2,F,36-45,27,1,Delhi,Southern,Healthcare,Clothing & Apparel,2,14317
+191,Customer,P4,F,26-35,27,0,Delhi,Western,IT Sector,Food,2,17773
+25,Customer,P4,M,18-25,23,0,Maharashtra,Western,Healthcare,Food,4,19694
+256,Customer,P2,M,26-35,26,1,Delhi,Central,Healthcare,Food,4,17178
+232,Customer,P4,M,26-35,28,1,Delhi,Central,Healthcare,Food,2,12557
+154,Customer,P4,F,26-35,26,0,Maharashtra,Western,Healthcare,Food,3,18767
+300,Customer,P4,F,36-45,45,0,Maharashtra,Central,Healthcare,Clothing & Apparel,2,18871
+394,Customer,P3,F,26-35,45,0,Karnataka,Southern,IT Sector,Food,1,17792
+369,Customer,P4,M,18-25,31,0,Karnataka,Western,Healthcare,Food,1,12772
+162,Customer,P3,M,18-25,31,1,Karnataka,Western,Healthcare,Food,1,9916
+241,Customer,P4,M,26-35,24,1,Delhi,Southern,Healthcare,Clothing & Apparel,2,2316
+120,Customer,P3,M,26-35,43,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,22159
+36,Customer,P4,M,26-35,25,0,Delhi,Western,IT Sector,Clothing & Apparel,3,12479
+325,Customer,P2,F,26-35,40,0,Maharashtra,Western,IT Sector,Clothing & Apparel,4,6830
+161,Customer,P4,M,36-45,44,1,Delhi,Southern,IT Sector,Clothing & Apparel,3,21527
+187,Customer,P4,M,26-35,40,1,Delhi,Western,Healthcare,Clothing & Apparel,2,20315
+165,Customer,P2,M,36-45,30,1,Maharashtra,Western,Healthcare,Clothing & Apparel,4,5685
+110,Customer,P2,M,36-45,39,0,Delhi,Central,IT Sector,Food,3,14737
+281,Customer,P3,F,18-25,41,1,Karnataka,Central,IT Sector,Food,1,2346
+115,Customer,P1,F,26-35,26,1,Karnataka,Southern,Healthcare,Food,4,1979
+9,Customer,P4,M,18-25,32,1,Maharashtra,Southern,IT Sector,Food,4,7125
+378,Customer,P1,F,18-25,41,1,Maharashtra,Southern,IT Sector,Food,1,13246
+283,Customer,P1,F,26-35,40,0,Karnataka,Southern,Healthcare,Food,3,11017
+384,Customer,P3,M,36-45,31,1,Delhi,Central,IT Sector,Clothing & Apparel,3,3793
+333,Customer,P4,F,26-35,35,1,Karnataka,Southern,Healthcare,Food,2,22230
+258,Customer,P1,M,36-45,22,1,Maharashtra,Central,IT Sector,Food,4,19624
+396,Customer,P3,M,26-35,18,1,Maharashtra,Western,IT Sector,Clothing & Apparel,2,12085
+112,Customer,P4,F,18-25,25,1,Maharashtra,Western,Healthcare,Clothing & Apparel,3,15941
+64,Customer,P1,M,36-45,24,0,Delhi,Southern,IT Sector,Clothing & Apparel,4,15143
+284,Customer,P1,M,26-35,32,0,Karnataka,Central,IT Sector,Clothing & Apparel,3,16816
+274,Customer,P2,F,26-35,26,1,Maharashtra,Western,IT Sector,Food,2,14201
+87,Customer,P2,F,26-35,31,1,Delhi,Central,IT Sector,Clothing & Apparel,1,21750
+394,Customer,P3,M,18-25,42,0,Maharashtra,Western,IT Sector,Clothing & Apparel,1,19831
+129,Customer,P4,M,36-45,45,1,Delhi,Southern,IT Sector,Food,3,22357
+391,Customer,P4,F,18-25,43,1,Karnataka,Central,IT Sector,Food,2,3931
+217,Customer,P3,M,18-25,35,0,Delhi,Southern,Healthcare,Food,1,18232
+74,Customer,P3,M,18-25,28,1,Maharashtra,Central,Healthcare,Clothing & Apparel,4,16460
+161,Customer,P4,F,36-45,35,1,Maharashtra,Southern,IT Sector,Food,3,22023
+53,Customer,P4,M,36-45,28,0,Delhi,Central,IT Sector,Food,3,23476
+141,Customer,P4,F,36-45,19,1,Delhi,Central,IT Sector,Clothing & Apparel,2,23111
+221,Customer,P4,M,36-45,41,0,Karnataka,Central,Healthcare,Food,3,17670
+389,Customer,P1,F,18-25,19,0,Maharashtra,Southern,IT Sector,Clothing & Apparel,1,20047
+387,Customer,P2,M,36-45,37,1,Delhi,Western,IT Sector,Food,1,2091
+68,Customer,P1,M,26-35,26,0,Maharashtra,Western,IT Sector,Food,1,2174
+269,Customer,P4,M,36-45,24,0,Delhi,Central,IT Sector,Clothing & Apparel,3,11225
+245,Customer,P2,F,18-25,30,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,2,5864
+150,Customer,P1,F,36-45,22,0,Karnataka,Western,Healthcare,Food,1,20178
+16,Customer,P4,M,18-25,44,0,Karnataka,Central,IT Sector,Food,1,19143
+220,Customer,P4,M,36-45,22,1,Delhi,Western,Healthcare,Food,4,12018
+37,Customer,P2,M,36-45,19,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,2,7327
+326,Customer,P4,M,26-35,40,0,Karnataka,Western,Healthcare,Food,2,17392
+84,Customer,P2,M,36-45,38,0,Delhi,Central,Healthcare,Food,4,17078
+310,Customer,P2,M,36-45,38,0,Delhi,Southern,Healthcare,Clothing & Apparel,2,10011
+396,Customer,P2,F,26-35,35,0,Maharashtra,Central,IT Sector,Clothing & Apparel,1,8931
+197,Customer,P3,F,36-45,26,0,Delhi,Western,IT Sector,Food,3,11987
+290,Customer,P2,M,26-35,24,0,Maharashtra,Southern,Healthcare,Food,3,14870
+164,Customer,P3,M,26-35,34,1,Karnataka,Western,IT Sector,Clothing & Apparel,1,624
+347,Customer,P4,F,36-45,43,1,Maharashtra,Western,Healthcare,Clothing & Apparel,1,23912
+279,Customer,P4,F,36-45,24,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,3,15838
+20,Customer,P1,F,26-35,28,1,Maharashtra,Central,IT Sector,Food,4,19141
+152,Customer,P2,F,26-35,34,0,Maharashtra,Southern,IT Sector,Food,1,14598
+272,Customer,P1,M,26-35,41,1,Delhi,Southern,Healthcare,Food,4,9123
+198,Customer,P4,M,36-45,23,1,Maharashtra,Central,Healthcare,Clothing & Apparel,2,13701
+176,Customer,P4,F,18-25,25,1,Karnataka,Central,Healthcare,Food,1,1609
+179,Customer,P2,M,18-25,28,1,Maharashtra,Southern,IT Sector,Food,4,5108
+167,Customer,P3,M,26-35,33,1,Maharashtra,Western,Healthcare,Food,1,16718
+212,Customer,P1,F,36-45,39,0,Karnataka,Southern,IT Sector,Clothing & Apparel,2,5713
+283,Customer,P3,F,18-25,39,1,Maharashtra,Western,Healthcare,Clothing & Apparel,3,11823
+115,Customer,P4,M,36-45,19,1,Delhi,Southern,IT Sector,Food,3,1481
+124,Customer,P2,M,26-35,42,1,Karnataka,Central,Healthcare,Food,1,22728
+199,Customer,P1,F,36-45,28,1,Karnataka,Southern,IT Sector,Food,1,17752
+205,Customer,P1,M,26-35,28,0,Delhi,Central,IT Sector,Food,2,19038
+197,Customer,P2,F,36-45,19,1,Karnataka,Western,Healthcare,Food,4,2025
+105,Customer,P2,F,18-25,23,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,14799
+286,Customer,P3,M,26-35,45,0,Maharashtra,Western,IT Sector,Clothing & Apparel,3,440
+157,Customer,P4,F,26-35,36,1,Karnataka,Southern,IT Sector,Clothing & Apparel,3,13913
+242,Customer,P2,F,26-35,20,1,Delhi,Central,IT Sector,Clothing & Apparel,3,6551
+213,Customer,P3,M,36-45,35,1,Delhi,Western,IT Sector,Food,3,16359
+319,Customer,P4,F,18-25,22,0,Delhi,Southern,IT Sector,Food,2,10898
+63,Customer,P3,M,26-35,19,1,Delhi,Central,Healthcare,Food,1,15129
+64,Customer,P3,M,26-35,37,1,Delhi,Southern,Healthcare,Food,4,22587
+111,Customer,P4,F,26-35,34,1,Karnataka,Central,Healthcare,Clothing & Apparel,1,5497
+388,Customer,P4,F,26-35,33,0,Maharashtra,Western,IT Sector,Food,3,13363
+168,Customer,P4,M,26-35,44,1,Delhi,Southern,IT Sector,Clothing & Apparel,1,20177
+12,Customer,P1,F,18-25,40,1,Karnataka,Southern,IT Sector,Clothing & Apparel,2,2932
+189,Customer,P4,F,18-25,24,0,Karnataka,Western,IT Sector,Clothing & Apparel,3,7500
+111,Customer,P4,F,26-35,35,0,Karnataka,Southern,Healthcare,Clothing & Apparel,3,14831
+320,Customer,P4,F,36-45,35,1,Karnataka,Central,Healthcare,Clothing & Apparel,3,4584
+9,Customer,P2,M,18-25,35,0,Delhi,Western,Healthcare,Food,4,22804
+257,Customer,P3,M,36-45,43,0,Maharashtra,Western,Healthcare,Clothing & Apparel,2,8693
+15,Customer,P4,M,36-45,22,0,Maharashtra,Western,Healthcare,Clothing & Apparel,2,15825
+225,Customer,P2,F,18-25,28,1,Maharashtra,Southern,Healthcare,Clothing & Apparel,4,13494
+320,Customer,P4,M,26-35,33,1,Karnataka,Southern,Healthcare,Clothing & Apparel,1,4882
+348,Customer,P3,M,36-45,40,0,Delhi,Central,Healthcare,Food,1,9477
+48,Customer,P4,M,18-25,31,0,Karnataka,Western,Healthcare,Food,4,16314
+79,Customer,P2,F,26-35,43,0,Karnataka,Southern,IT Sector,Food,1,2018
+64,Customer,P2,F,36-45,25,0,Delhi,Central,Healthcare,Food,3,11067
+42,Customer,P4,M,36-45,19,1,Karnataka,Central,IT Sector,Clothing & Apparel,1,14071
+10,Customer,P1,F,36-45,22,0,Maharashtra,Western,IT Sector,Food,3,15293
+158,Customer,P1,M,36-45,26,0,Delhi,Central,Healthcare,Food,2,17914
+183,Customer,P1,M,26-35,45,1,Maharashtra,Western,IT Sector,Clothing & Apparel,4,7353
+55,Customer,P2,F,18-25,24,0,Delhi,Western,Healthcare,Food,1,21922
+335,Customer,P2,F,36-45,25,0,Delhi,Central,IT Sector,Clothing & Apparel,2,1393
+222,Customer,P4,M,18-25,43,1,Karnataka,Western,IT Sector,Clothing & Apparel,4,730
+316,Customer,P4,F,26-35,21,1,Maharashtra,Central,Healthcare,Clothing & Apparel,2,8130
+229,Customer,P2,F,26-35,34,1,Karnataka,Western,Healthcare,Food,1,7230
+216,Customer,P3,M,36-45,40,1,Delhi,Western,Healthcare,Food,3,15936
+53,Customer,P3,F,18-25,21,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,5181
+157,Customer,P2,F,36-45,31,1,Karnataka,Western,IT Sector,Food,2,20619
+286,Customer,P1,F,26-35,28,1,Karnataka,Southern,IT Sector,Food,1,11071
+99,Customer,P4,F,18-25,39,1,Karnataka,Western,Healthcare,Food,3,4854
+223,Customer,P2,M,18-25,25,1,Karnataka,Southern,Healthcare,Clothing & Apparel,1,3322
+258,Customer,P3,F,18-25,22,1,Karnataka,Western,Healthcare,Clothing & Apparel,2,5088
+169,Customer,P4,F,36-45,45,1,Delhi,Southern,Healthcare,Food,2,10516
+398,Customer,P3,F,18-25,25,1,Karnataka,Southern,Healthcare,Food,4,11782
+367,Customer,P3,F,36-45,42,0,Delhi,Central,Healthcare,Food,4,15852
+248,Customer,P3,F,26-35,20,0,Maharashtra,Western,IT Sector,Clothing & Apparel,1,14992
+342,Customer,P2,F,18-25,41,1,Delhi,Central,IT Sector,Clothing & Apparel,4,4613
+318,Customer,P3,M,18-25,27,1,Karnataka,Southern,Healthcare,Food,4,11228
+89,Customer,P3,M,36-45,21,0,Delhi,Central,IT Sector,Clothing & Apparel,3,18534
+97,Customer,P4,F,26-35,30,0,Maharashtra,Western,Healthcare,Food,2,4116
+67,Customer,P4,F,36-45,28,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,2,1844
+45,Customer,P3,F,18-25,29,1,Maharashtra,Western,Healthcare,Food,4,22309
+366,Customer,P4,F,18-25,30,1,Delhi,Southern,IT Sector,Clothing & Apparel,4,11438
+160,Customer,P1,M,18-25,22,1,Delhi,Western,IT Sector,Food,2,11597
+63,Customer,P4,M,26-35,27,1,Delhi,Western,IT Sector,Clothing & Apparel,3,15222
+117,Customer,P4,F,18-25,27,1,Maharashtra,Western,Healthcare,Food,1,12189
+303,Customer,P2,F,18-25,42,0,Maharashtra,Central,IT Sector,Clothing & Apparel,1,21914
+143,Customer,P3,F,18-25,40,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,1,1297
+125,Customer,P1,M,26-35,30,0,Maharashtra,Southern,Healthcare,Food,2,8650
+232,Customer,P3,F,36-45,25,0,Delhi,Central,IT Sector,Clothing & Apparel,3,9308
+145,Customer,P3,F,18-25,39,0,Karnataka,Central,IT Sector,Clothing & Apparel,1,1732
+168,Customer,P4,M,18-25,19,0,Maharashtra,Western,Healthcare,Clothing & Apparel,4,17335
+221,Customer,P3,M,26-35,34,0,Delhi,Western,IT Sector,Clothing & Apparel,4,19552
+141,Customer,P3,M,26-35,37,1,Maharashtra,Western,IT Sector,Food,1,5312
+370,Customer,P3,F,18-25,29,0,Karnataka,Southern,Healthcare,Food,1,21123
+278,Customer,P4,M,36-45,25,0,Maharashtra,Central,Healthcare,Food,4,3640
+1,Customer,P1,F,18-25,20,0,Delhi,Western,Healthcare,Food,2,10621
+325,Customer,P1,F,36-45,20,0,Delhi,Southern,Healthcare,Clothing & Apparel,4,8090
+65,Customer,P2,F,36-45,41,0,Delhi,Western,IT Sector,Food,3,19258
+215,Customer,P2,F,36-45,37,1,Maharashtra,Central,IT Sector,Food,4,22725
+288,Customer,P4,M,36-45,31,1,Karnataka,Southern,Healthcare,Food,3,21640
+98,Customer,P1,F,36-45,45,0,Delhi,Southern,Healthcare,Food,2,9470
+158,Customer,P2,M,36-45,20,1,Maharashtra,Central,Healthcare,Clothing & Apparel,4,3240
+362,Customer,P1,M,18-25,32,0,Maharashtra,Central,Healthcare,Food,2,6842
+115,Customer,P4,M,36-45,31,0,Karnataka,Western,Healthcare,Clothing & Apparel,4,21164
+48,Customer,P2,F,18-25,20,0,Delhi,Southern,Healthcare,Food,4,15979
+385,Customer,P1,M,18-25,19,0,Karnataka,Western,Healthcare,Food,4,438
+157,Customer,P3,M,36-45,42,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,3,4314
+106,Customer,P4,F,18-25,26,0,Karnataka,Western,Healthcare,Clothing & Apparel,3,9755
+371,Customer,P2,F,18-25,20,0,Delhi,Southern,IT Sector,Food,3,5037
+285,Customer,P1,M,18-25,43,0,Karnataka,Western,IT Sector,Clothing & Apparel,2,10493
+286,Customer,P3,F,36-45,23,1,Delhi,Southern,Healthcare,Clothing & Apparel,1,14657
+385,Customer,P2,F,36-45,27,0,Maharashtra,Southern,Healthcare,Food,1,18840
+31,Customer,P1,M,26-35,34,0,Maharashtra,Central,IT Sector,Food,1,14563
+305,Customer,P4,F,36-45,27,1,Delhi,Southern,IT Sector,Clothing & Apparel,1,21658
+241,Customer,P1,M,26-35,20,0,Maharashtra,Central,Healthcare,Food,4,12070
+284,Customer,P2,F,36-45,26,1,Maharashtra,Central,Healthcare,Clothing & Apparel,1,22636
+234,Customer,P2,M,18-25,19,0,Karnataka,Southern,Healthcare,Clothing & Apparel,3,23445
+289,Customer,P1,M,26-35,33,1,Maharashtra,Western,IT Sector,Food,1,15800
+290,Customer,P3,F,18-25,25,1,Delhi,Southern,IT Sector,Food,2,21065
+322,Customer,P4,F,26-35,31,0,Delhi,Central,Healthcare,Food,1,21815
+136,Customer,P3,M,36-45,35,1,Karnataka,Southern,Healthcare,Food,1,2483
+109,Customer,P4,M,36-45,28,1,Karnataka,Central,IT Sector,Food,2,19245
+191,Customer,P2,M,18-25,44,0,Karnataka,Central,Healthcare,Clothing & Apparel,4,16513
+251,Customer,P3,M,26-35,41,1,Karnataka,Western,IT Sector,Clothing & Apparel,1,2101
+135,Customer,P2,F,36-45,31,0,Delhi,Central,Healthcare,Food,4,1966
+321,Customer,P1,M,18-25,31,0,Karnataka,Western,Healthcare,Food,2,20666
+283,Customer,P3,F,18-25,33,0,Delhi,Central,IT Sector,Clothing & Apparel,1,5979
+355,Customer,P3,F,26-35,41,1,Maharashtra,Central,IT Sector,Clothing & Apparel,2,7867
+251,Customer,P1,M,18-25,44,0,Delhi,Southern,IT Sector,Clothing & Apparel,3,13355
+362,Customer,P2,M,36-45,29,0,Maharashtra,Western,IT Sector,Clothing & Apparel,2,12204
+172,Customer,P1,F,36-45,29,0,Karnataka,Southern,Healthcare,Clothing & Apparel,1,11705
+361,Customer,P1,M,36-45,27,0,Maharashtra,Western,IT Sector,Food,3,2040
+274,Customer,P3,F,36-45,32,1,Delhi,Western,IT Sector,Clothing & Apparel,2,10071
+39,Customer,P4,F,18-25,22,0,Maharashtra,Southern,IT Sector,Food,2,17109
+122,Customer,P3,M,26-35,29,0,Maharashtra,Southern,Healthcare,Food,1,22992
+151,Customer,P3,M,18-25,19,1,Karnataka,Western,Healthcare,Clothing & Apparel,1,13912
+298,Customer,P4,M,18-25,32,0,Delhi,Central,IT Sector,Food,3,14799
+183,Customer,P2,M,18-25,34,1,Karnataka,Western,IT Sector,Food,3,14002
+144,Customer,P2,M,36-45,37,0,Delhi,Southern,Healthcare,Food,3,233
+356,Customer,P1,F,26-35,27,1,Delhi,Southern,IT Sector,Food,1,16356
+386,Customer,P2,M,18-25,40,0,Delhi,Central,Healthcare,Food,4,16079
+168,Customer,P2,M,36-45,22,0,Maharashtra,Southern,Healthcare,Clothing & Apparel,2,11397
+97,Customer,P3,F,26-35,45,0,Karnataka,Southern,IT Sector,Food,4,8152
+106,Customer,P4,F,26-35,32,0,Karnataka,Central,Healthcare,Food,1,4900
+103,Customer,P1,F,18-25,35,1,Karnataka,Western,IT Sector,Clothing & Apparel,3,15754
+8,Customer,P2,F,18-25,38,1,Karnataka,Western,Healthcare,Food,1,8567
+227,Customer,P1,F,26-35,32,1,Maharashtra,Central,IT Sector,Food,2,20232
+116,Customer,P2,M,36-45,35,1,Maharashtra,Central,IT Sector,Clothing & Apparel,4,6627
+250,Customer,P2,M,26-35,34,1,Karnataka,Southern,IT Sector,Clothing & Apparel,1,6696
+312,Customer,P3,M,18-25,18,1,Karnataka,Central,Healthcare,Food,4,5241
+119,Customer,P3,F,36-45,27,1,Karnataka,Central,IT Sector,Food,4,3378
+9,Customer,P2,F,26-35,28,0,Karnataka,Western,IT Sector,Food,4,3311
+231,Customer,P2,F,26-35,19,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,3,19830
+66,Customer,P3,F,36-45,36,0,Maharashtra,Southern,Healthcare,Food,3,6773
+250,Customer,P4,M,18-25,38,0,Delhi,Central,IT Sector,Clothing & Apparel,1,13619
+125,Customer,P4,M,36-45,29,1,Karnataka,Western,Healthcare,Clothing & Apparel,4,7837
+341,Customer,P2,M,18-25,42,1,Karnataka,Southern,IT Sector,Clothing & Apparel,3,2792
+213,Customer,P2,M,18-25,30,0,Delhi,Western,IT Sector,Food,2,17079
+271,Customer,P1,F,18-25,31,1,Maharashtra,Central,Healthcare,Clothing & Apparel,2,13916
+145,Customer,P2,F,18-25,40,1,Karnataka,Central,Healthcare,Food,2,21891
+166,Customer,P3,F,26-35,20,0,Karnataka,Central,Healthcare,Food,2,13975
+353,Customer,P3,M,26-35,22,1,Karnataka,Southern,IT Sector,Food,2,6057
+228,Customer,P4,F,36-45,42,0,Karnataka,Western,Healthcare,Food,3,2964
+83,Customer,P2,M,36-45,22,1,Maharashtra,Central,Healthcare,Food,1,13720
+44,Customer,P2,F,26-35,43,0,Karnataka,Southern,Healthcare,Food,4,6543
+225,Customer,P1,M,36-45,39,1,Karnataka,Western,Healthcare,Food,4,17484
+329,Customer,P2,M,26-35,20,1,Maharashtra,Western,Healthcare,Clothing & Apparel,1,20446
+311,Customer,P1,M,26-35,43,0,Maharashtra,Central,Healthcare,Clothing & Apparel,4,6220
+21,Customer,P2,F,26-35,40,1,Karnataka,Southern,IT Sector,Clothing & Apparel,1,17344
+371,Customer,P3,M,26-35,22,0,Karnataka,Western,IT Sector,Food,4,11817
+281,Customer,P1,M,18-25,20,1,Delhi,Western,IT Sector,Clothing & Apparel,3,21184
+349,Customer,P4,M,18-25,19,1,Delhi,Central,Healthcare,Clothing & Apparel,4,21508
+394,Customer,P1,M,26-35,37,0,Delhi,Western,Healthcare,Food,2,12071
+55,Customer,P1,M,26-35,40,1,Maharashtra,Western,Healthcare,Clothing & Apparel,4,17975
+20,Customer,P1,M,18-25,29,0,Maharashtra,Central,IT Sector,Food,4,3140
+316,Customer,P4,F,36-45,33,0,Delhi,Western,Healthcare,Food,4,9201
+387,Customer,P4,F,26-35,20,1,Maharashtra,Southern,IT Sector,Clothing & Apparel,4,22866
+270,Customer,P4,M,26-35,24,0,Karnataka,Western,Healthcare,Clothing & Apparel,2,10882
